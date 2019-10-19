@@ -8,38 +8,43 @@ Refer to the diagram for the [LineTracker scenegraph structure](scenegraph#line-
 
 ## Dependencies
 
-The LineTracker class inherits the [GeometryTracker](GeometryTracker) class.
+The LineTracker class inherits the [`GeometryTracker`](GeometryTracker) class.
 
 ## Attributes
 
 ### line
-    line = self.geometry.add_node(coin_enums.NodeTypes.LINE_SET, name)
+  ```python
+  line = self.geometry.add_node(coin_enums.NodeTypes.LINE_SET, name)
+  ```
 Reference to the coin `SoLineSet` node
 
 ## Methods
 
 ### __init__()
-    __init__(self, name, points, parent, view=None)
-Initializes the LineTracker, applying the list of points (in tuple form) to the underlying `SoCoordinate3` node.
+  ```python
+  __init__(self, name, points, parent, view=None)
+  ```
+Initializes the [`LineTracker`](LineTracjer), applying the list of points (in tuple form) to the underlying `SoCoordinate3` node.
 
 # Example
 **(requires FreeCAD-specific module dependencies)**
 
-    import FreeCADGui as Gui
+  ```python
+  import FreeCADGui as Gui
 
-    from pivy_trackers.tracker.context_tracker import ContextTracker
-    from pivy_trackers.tracker.line_tracker import LineTracker
+  from pivy_trackers.tracker.context_tracker import ContextTracker
+  from pivy_trackers.tracker.line_tracker import LineTracker
 
 
-    class MyLineTracker(ContextTracker):
+  class MyLineTracker(ContextTracker):
 
-        def __init__(self):
+      def __init__(self):
 
-            super().__init__('MyLineTracker', Gui.ActiveDocument.ActiveView)
+          super().__init__('MyLineTracker', Gui.ActiveDocument.ActiveView)
 
-            self.line_tracker = \
-                LineTracker('line_tracer', [(0.0, 0.0, 0.0), (100.0, 100.0, 0.0)], self.base)
+          self.line_tracker = \
+              LineTracker('line_tracer', [(0.0, 0.0, 0.0), (100.0, 100.0, 0.0)], self.base)
 
-            self.set_visibility()
-            self.insert_into_scenegraph(True)
-    
+          self.set_visibility()
+          self.insert_into_scenegraph(True)
+  ```
