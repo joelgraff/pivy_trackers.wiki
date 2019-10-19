@@ -52,7 +52,7 @@ It is important to note two things:
 
 # Traits
 
-Traits make the Tracker.
+_Traits make the Tracker._
 
 Traits are intended to provide an _a la carte_ feature set from which a Tracker may be created using multiple inheritance. Each trait encapsulates a pre-defined scenegraph node structure as well as adding methods and attributes specific to the trait to the Tracker class object which inherits it.  Note that traits tend to be "atomic" in nature.  That is, a trait is intended to represent the most basic element of a tracker, encapsulating one, and only one, functionality.  Traits, themselves do not inherit other traits.
 
