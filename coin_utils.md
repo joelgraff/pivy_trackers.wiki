@@ -33,10 +33,11 @@ Adds a child node of type `node_class` to `parent`, named as `name`.  If `name` 
 For valid parents, uses `insert_child` to delay insertion pending graph traversals.
 
 # Example
+  ```python
+  from pivy_trackers.coin import coin_utils as utils
+  from pivy_trackers.coin.coin_enums import NodeTypes as Nodes
 
-    from pivy_trackers.coin import coin_utils as utils
-    from pivy_trackers.coin.coin_enums import NodeTypes as Nodes
-
-    my_parent = utils.add_child(Nodes.GROUP, None, 'Parent')
-    my_child = utils.add_child(Nodes.TRANSFORM, my_parent, 'Transform')
-    utils.dump_node(my_parent)
+  my_parent = utils.add_child(Nodes.GROUP, None, 'Parent')
+  my_child = utils.add_child(Nodes.TRANSFORM, my_parent, 'Transform')
+  utils.dump_node(my_parent)
+  ```
