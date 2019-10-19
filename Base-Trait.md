@@ -102,16 +102,17 @@ Wrapper for [CoinGroup.set_visibility()](coin_group#set_visibility).  Enables / 
 ## Example
 
 Create an instance of the Base trait class, defining it's name and inserting it into the scenegraph
+  ```python
+  from pivy_trackers.base import Base
 
-    from pivy_trackers.base import Base
+  def base_trait_example():
 
-    def base_trait_example():
+      #Create the Base trait class instance
+      base_trait = Base(name='DocumentName.ObjectName.MyTracker')
 
-        #Create the Base trait class instance
-        base_trait = Base(name='DocumentName.ObjectName.MyTracker')
+      #set the trait visibility
+      base_trait.set_visibility(False)
 
-        #set the trait visibility
-        base_trait.set_visibility(False)
-
-        #insert the graph into the main scenegraph
-        base_trait.insert_into_scenegraph()
+      #insert the graph into the main scenegraph
+      base_trait.insert_into_scenegraph()
+  ```
