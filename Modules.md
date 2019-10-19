@@ -20,7 +20,7 @@ That said, working directly with the Pivy/Coin API can be a bit tedious and time
 
 Custom trackers may be created by simply importing the appropriate trait modules and including them as superclasses for inheritance in the custom tracker's class signature. An excerpt from the `GeometryTracker` class definition gives a good example:
 
-```python
+  ```python
     from .trait.base import Base
     from .trait.style import Style
     from .trait.event import Event
@@ -46,7 +46,7 @@ Custom trackers may be created by simply importing the appropriate trait modules
             self.coin_style = CoinStyles.DEFAULT
             self.set_style()
             self.separate_select = False
-```
+  ```
 
 It is important to note two things:  
 1. The order of the traits in the inheritance list matters (see the [**Traits**](Modules#Traits) documentation for details). 
