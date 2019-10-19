@@ -1,13 +1,18 @@
 # Scenegraph Structures
 
-This section goes into detail about the scenegraph node structures generated and maintained by the pivy_trackers classes.  If you are unfamiliar with scenegraphs and how they work, it will be helpful to develop at least a general understanding.  
+This section goes into detail about the scenegraph node structures generated and maintained by the pivy_trackers classes.  
 
+## Background
+
+If you are unfamiliar with scenegraphs and how they work, it will be helpful to develop at least a general understanding.  
+
+<details>
+<summary><i>Expand this section to get a more background comprehensive understanding of Scenegraphs</i></summary>
 A few links of general information:
 
 * [WebGL scenegraph fundamentals](https://webglfundamentals.org/webgl/lessons/webgl-scene-graph.html)
 * [gamedev.net explanation](http://archive.gamedev.net/archive/reference/programming/features/scenegraph/index.html)
 * [StackOverflow question](https://stackoverflow.com/questions/5319282/game-engines-what-are-scene-graphs)
-
 
 Additionally, links to the Coin3D documentation for referenced scenegraph nodes:
 
@@ -23,6 +28,9 @@ Additionally, links to the Coin3D documentation for referenced scenegraph nodes:
 * [SoSeparator](https://grey.colorado.edu/coin3d/classSoSeparator.html)
 * [SoSwitch](https://grey.colorado.edu/coin3d/classSoSwitch.html)
 * [SoTransform](https://grey.colorado.edu/coin3d/classSoTransform.html)
+</details>
+
+## Various Scenegraph Structures in Pivy_trackers
 
 Most of the [traits](Modules#traits) in pivy_trackers create a corresponding scenegraph node structure to provide it's functionality.
 
