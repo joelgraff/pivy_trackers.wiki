@@ -49,6 +49,7 @@ Custom trackers may be created by simply importing the appropriate trait modules
   ```
 
 **It is important to note two things:**  
+
 1. The order of the traits in the inheritance list matters (see the [**Traits**](Modules#Traits) documentation for details). 
 2. The trait classes should be initialized before any custom initialization code is run.  That is, `super().__init__()` should be called first.
 
