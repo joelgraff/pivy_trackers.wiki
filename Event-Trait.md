@@ -16,103 +16,145 @@ The Event trait depends on the [Base](Base-Trait) trait.
 
 The following attributes are prototypes for [Base](Base-Trait) members:
 
-    base = None
-    view_state = None
-    mouse_state = None
-    name = ''
+  ```python
+  base = None
+  view_state = None
+  mouse_state = None
+  name = ''
+  ```
 
 ## Static Attributes
-
-    Event._self_weak_list = []
+  ```python
+  Event._self_weak_list = []
+  ```
 A list of weak references to event objects for pathing
-
-    Event._default_callback_node = None
+  ```python
+  Event._default_callback_node = None
+  ```
 A callback node used for global event updates
 
 ## Static Methods
-
-    Event.set_paths()
+  ```python
+  Event.set_paths()
+  ```
 Used to set paths on event nodes which have been flagged as requiring an event path
 
 ## Attributes
 
 ### event
-    event = CoinGroup(switch_first=True, is_separator=False, is_switched=True,
+  ```python
+  event = CoinGroup(switch_first=True, is_separator=False, is_switched=True,
                       parent=self.base, name=self.name + '__EVENTS')
+  ```
 Refers to the CoinGroup object containing the `SoEventCallback` nodes
 
 ### event.callbacks
-    event.callbacks = []
+  ```python
+  event.callbacks = []
+  ```
 List of references to `SoEventCallback` nodes which have been added to this Event trait instance
 
 ### callbacks
-    callbacks = []
+  ```python
+  callbacks = []
+  ```
 List of references to Python callback functions which have been added to this Event trait instance
 
 ### path_nodes
-    path_nodes = []
+  ```python
+  path_nodes = []
+  ```
 List of references to coin `SoNode` objects which provide the target path for a `SoEventCallback` node to be triggered.  These must be rendered nodes, like `SoMarkerSet` or `SoLineSet`.  If multiple `SoEventCallback` nodes exist, do not have the same path (or have no paths), a separate reference in the `path_nodes` list must exist, corresponding to the relevant `SoEventCallback` node.  Where there are fewer path node references that callback node references, the last path node in the list is used for all remaining callback nodes.  See the [example](Event-Trait#Example) for details.
 
 ## Methods
 
 ### __init__()
-    self.__init__(self):
+  ```python
+  self.__init__(self):
+  ```
 Generates the CoinGroup structure for the Event trait, establishes singleton global callbacks for mouse state updates, and prepares the class for callback handling and pathing
 
 ### _event_mouse_event()
-    def _event_mouse_event(self, data, event_cb)
+  ```python
+  def _event_mouse_event(self, data, event_cb)
+  ```
 Internal class event callback for updating mouse state
 
 ### _event_button_event()
-    def _event_button_event(self, data, event_cb)
+  ```python
+  def _event_button_event(self, data, event_cb)
+  ```
 Internal class event callback for updating button state
 
 ### add_button_event()
-    add_button_event(self, callback):
+  ```python
+  add_button_event(self, callback):
+  ```
 Convenience function to add a mouse button (`SoMouseButtonEvent`) event callback to the `events` group
 
 ### add_event_callback()
-    add_event_callback(self, event_type, callback, index=-1)
+  ```python
+  add_event_callback(self, event_type, callback, index=-1)
+  ```
 Adds a callback to the last-created `SoEventCallback` node.  If none exist, one is created.
 
-* event_type - The class of the event to be created <br>(e.g. `coin.SoLocation2Event.getClassTypeId()` or `coin_enums.MouseEvents.LOCATION2`)
-* callback - A reference to the Python callback function
-* index - Index of the `SoEventCallback`node to which the callback should be added.  If -1, the last-created node is used.
+* **`event_type`** - The class of the event to be created  
+  (e.g. `coin.SoLocation2Event.getClassTypeId()` or `coin_enums.MouseEvents.LOCATION2`)  
+* **`callback`** - A reference to the Python callback function
+* **`index`** - Index of the `SoEventCallback`node to which the callback should be added.  If -1, the last-created node is used.
 
 ### add_event_callback_node()
-    add_event_callback_node(self)
+  ```python
+  add_event_callback_node(self)
+  ```
 Adds a `SoEventCallback` node to the group node referenced by `event`.  Use `add_event_callback` to add callbacks to the Event class trait.
 
 ### add_mouse_event()
-    add_mouse_event(self, callback)
+  ```python
+  add_mouse_event(self, callback)
+  ```
 Convenience function to add a mouse (`SoLocation2Event`) event callback to the `events` group
 
 ### events_enabled
-    events_enabled(self)
+  ```python
+  events_enabled(self)
+  ```
 Returns whether or not event switch has enabled the event callback nodes
 
 ### remove_button_event()
-    remove_button_event(self, callback)
+  ```python
+  remove_button_event(self, callback)
+  ```
 Convenience function to remove a mouse (`SoMouseButtonEvent`) event callback from the `events` group
 
 ### remove_event_callback()
-    remove_event_callback(self, event_type, callback, index=-1)
+  ```python
+  remove_event_callback(self, event_type, callback, index=-1)
+  ```
 Remove an event callback.  Removes the corresponding node if all callbacks are deleted.
 
 ### remove_event_callback_node()
-    remove_event_callback_node(self, index)
+  ```python
+  remove_event_callback_node(self, index)
+  ```
 Remove the `SoEventCallback` node from the `event` group at `index`.  Use `remove_event_callback()` to remove callbacks instead.
 
 ### remove_mouse_event()
-    remove_mouse_event(self, callback)
+  ```python
+  remove_mouse_event(self, callback)
+  ```
 Convenience function to remove a mouse (`SoLocation2Event`) event callback from the `events` group
 
 ### set_event_paths()
-    set_event_paths(self)
+  ```python
+  set_event_paths(self)
+  ```
 Set paths for all `SoEventCallback` nodes.  Typically performed immediately after graph is inserted into scenegraph
 
 ### toggle_event_callbacks()
-    toggle_event_callbacks(self)
+  ```python
+  toggle_event_callbacks(self)
+  ```
 Switch event callbacks on or off
 
 
