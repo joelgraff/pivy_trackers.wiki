@@ -90,6 +90,10 @@ Returns a boolean indicating whether or not the graph is visible
     remove_node(self, node)
 Remove a node from the graph
 
+### set_transform_center()
+    set_transform_center(self, vector)
+Set the center point of the group `SoTransform` node, if it exists.  Point must be in tuple form.
+
 ### set_visibility()
     set_visibility(self, visible=True)
 Toggles the graph's visibility setting `self.switch.whichChild` to either 0 or -1.
