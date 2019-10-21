@@ -118,53 +118,54 @@ Switch event callbacks on or off
 
 # Example
 
-    from pivy_trackers.coin.coin_enums import NodeTypes as Nodes
+```python
+  from pivy_trackers.coin.coin_enums import NodeTypes as Nodes
 
-    from pivy_trackers.trait.base import Base
-    from pivy_trackers.trait.event import Event
-    from pivy_trackers.trait.geometry import Geometry
+  from pivy_trackers.trait.base import Base
+  from pivy_trackers.trait.event import Event
+  from pivy_trackers.trait.geometry import Geometry
 
-    class my_tracker(Base, Event, Geometry):
+  class my_tracker(Base, Event, Geometry):
 
-    def __init__(self):
+  def __init__(self):
 
-        super().__init__(name='my_tracker', parent=None)
+      super().__init__(name='my_tracker', parent=None)
 
-        #Add a mouse movement and button event callback,
-        #creating a new `SoEventCallback` node automatically
-        self.add_mouse_event(self.my_mouse_event)
-        self.add_button_event(self.my_button_event)
+      #Add a mouse movement and button event callback,
+      #creating a new `SoEventCallback` node automatically
+      self.add_mouse_event(self.my_mouse_event)
+      self.add_button_event(self.my_button_event)
 
-        #Append None to the path_nodes array to ensure
-        #the first `SoEventCallback` node is not pathed
-        self.path_nodes.append(None)
-        
-        #Manually add a second callback node
-        self.add_callback_node()
+      #Append None to the path_nodes array to ensure
+      #the first `SoEventCallback` node is not pathed
+      self.path_nodes.append(None)
+      
+      #Manually add a second callback node
+      self.add_callback_node()
 
-        #Add new callbacks (will be added automatically to last-created callback node)
-        self.add_mouse_event(self.my_pathed_mouse_event)
-        self.add_button_event(self.my_pathed_button_event)
+      #Add new callbacks (will be added automatically to last-created callback node)
+      self.add_mouse_event(self.my_pathed_mouse_event)
+      self.add_button_event(self.my_pathed_button_event)
 
-        #Create some geometry
-        _marker = self.geometry.add_node(Nodes.MARKER_SET, 'my_marker')
+      #Create some geometry
+      _marker = self.geometry.add_node(Nodes.MARKER_SET, 'my_marker')
 
-        #Add a reference to the geometry for creating a path
-        self.path_nodes.append(_marker)
+      #Add a reference to the geometry for creating a path
+      self.path_nodes.append(_marker)
 
-        #Place the geometry at the origin
-        self.geometry.set_coordinates((0.0, 0.0, 0.0))
-        
+      #Place the geometry at the origin
+      self.geometry.set_coordinates((0.0, 0.0, 0.0))
+      
 
-    def my_mouse_event(self, user_data, event_cb):
-        print('my_mouse_event called!')
+  def my_mouse_event(self, user_data, event_cb):
+      print('my_mouse_event called!')
 
-    def my_button_event(self, user_data, event_cb):
-        print('my_button_event called!')
+  def my_button_event(self, user_data, event_cb):
+      print('my_button_event called!')
 
-    def my_pathed_mouse_event(self, user_data, event_cb):
-        print('my_pathed_mouse_event called!')
+  def my_pathed_mouse_event(self, user_data, event_cb):
+      print('my_pathed_mouse_event called!')
 
-    def my_pathed_button_event(self, user_data, event_cb):
-        print('my_pathed_button_event called!')
-
+  def my_pathed_button_event(self, user_data, event_cb):
+      print('my_pathed_button_event called!')
+```
