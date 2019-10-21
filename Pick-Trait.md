@@ -48,7 +48,7 @@ Returns whether or not the Pick trait has enabled node picking.
 
 # Example
 
-```python
+  ```python
   from pivy_trackers.trait.base import Base
   from pivy_trackers.trait.pick import Pick
 
@@ -60,4 +60,4 @@ Returns whether or not the Pick trait has enabled node picking.
 
           #disable picking. Picking is enabled by default, with or without Pick trait.
           self.set_pick_style(False)
-```
+  ```
