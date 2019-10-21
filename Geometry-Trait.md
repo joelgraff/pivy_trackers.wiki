@@ -11,58 +11,69 @@ The Geometry trait depends on the [Base](Base-Trait) and [Style](Style-Trait) tr
 
 ## Prototypes
 The following prototypes provided by the Base and Style traits are defined:
+  ```python
+  base
+  active_style
+  name
 
-    base
-    active_style
-    name
-
-    set_visibility()
-
+  set_visibility()
+  ```
 ## Attributes
 
 ### geometry
-    geometry = CoinGroup(
+  ```python
+  geometry = CoinGroup(
                    is_separator=False, is_switched=False,
                    parent=self.base, name=self.name + '__GEOMETRY')
+  ```
 Defined as a single group without a switch, any transformations applied to the Geometry Trait are retained and applied to siblings positioned later in the graph traversal.
 
 The geometry CoinGroup defines a `transform` (`SoTransform`) and `coordinate` (`SoCoordinate3`) node.
 
 ### prev_coordinates
-    prev_coordinates = [()]
+  ```python
+  prev_coordinates = [()]
+  ```
 Retains a copy of the previous set of coordinates applied to the geometry
 
 ## Methods
 
 ### update()
-    update(self, coordinates)
+  ```python
+  update(self, coordinates)
+  ```
 Base implementation for geometry updates.  Currently does nothing.
 
 ### set_coordinates()
+  ```python
     set_coordinates(self, coordinates=None)
+  ```
 Set the passed coordinates as the value(s) of the `coordinate` node.
 
 `coordinate` may be either a single or list of, `Iterable` data structure(s).  Structures are converted to Python tuples if not already in that form.
 
 ### get()
-   get(self, _dtype=tuple)
+  ```python
+  get(self, _dtype=tuple)
+  ```
 Returns a list of the coordinate value(s) stored in `coordinate` (specifically, `SoCoordinate3.point.getValues()`) as a list of iterable objects.  The type of iterable may be specified with `_dtype`.
 
 # Example
+  ```python
+  from pivy_trackers.trait.base import Base
+  from pivy_trackers.trait.event import Event
+  from pivy_trackers.trait.geometry import Geometry
 
-    from pivy_trackers.trait.base import Base
-    from pivy_trackers.trait.event import Event
-    from pivy_trackers.trait.geometry import Geometry
+  class my_tracker(Base, Event, Geometry):
 
-    class my_tracker(Base, Event, Geometry):
+  def __init__(self):
 
-    def __init__(self):
-
-        super().__init__(name='my_tracker', parent=None)
+      super().__init__(name='my_tracker', parent=None)
 
 
-        #Create some geometry
-        _marker = self.geometry.add_node(Nodes.MARKER_SET, 'my_marker')
+      #Create some geometry
+      _marker = self.geometry.add_node(Nodes.MARKER_SET, 'my_marker')
 
-        #Place the geometry at the origin
-        self.geometry.set_coordinates((0.0, 0.0, 0.0))
+      #Place the geometry at the origin
+      self.geometry.set_coordinates((0.0, 0.0, 0.0))
+  ```
