@@ -39,9 +39,9 @@ The following prototypes from Base, Style, and Event are defined:
 
 ## Attributes
 
-### handle_events
+### handle_select_events
     handle_events = True
-Boolean indicating whether or not events are handled (sunk) with this callback.  Set to False to allow `SoEventCallback` nodes later in the graph traversal to also receive these events
+Boolean indicating whether or not Select events are handled (sunk) with this callback.  Set to False to allow `SoEventCallback` nodes later in the graph traversal to also receive these events
 
 ### select
     select = coin.SoType.fromName("SoFCSelection").createInstance()
