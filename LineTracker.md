@@ -12,11 +12,23 @@ The LineTracker class inherits the [`GeometryTracker`](GeometryTracker) class.
 
 ## Attributes
 
+### drag_style
+  ```python
+  drag_style = self.DragStyle.AVERAGE
+  ```
+Default method by which the drag style is computed in the [LineTracker.update_drag_center()](LineTracker#update_drag_center) callback.
+
 ### line
   ```python
   line = self.geometry.add_node(coin_enums.NodeTypes.LINE_SET, name)
   ```
 Reference to the coin `SoLineSet` node
+
+### points
+  ```python
+  points = points
+  ```
+A list of points (3-tuples) for the line definition.
 
 ## Methods
 
@@ -25,6 +37,18 @@ Reference to the coin `SoLineSet` node
   __init__(self, name, points, parent, view=None)
   ```
 Initializes the [`LineTracker`](LineTracjer), applying the list of points (in tuple form) to the underlying `SoCoordinate3` node.
+
+### update()
+  ```python
+  update(self, points)
+  ```
+Update the line coordinates with the passed list of points in tuple form.
+
+### update_drag_center()
+  ```python
+  update_drag_center(self)
+  ```
+Update the drag center point for rotation based on the style specified in [drag_style](LineTracker#drag_style)
 
 # Example
 **(requires FreeCAD-specific module dependencies)**
