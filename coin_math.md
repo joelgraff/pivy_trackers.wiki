@@ -27,9 +27,9 @@ Get the direction of rotation rotating between `from_vector` and `to_vector`.
 
 Returns:
 
--1 = Counterclockwise
-1 = Clockwise
-0 = Indeterminate / Error
+* -1 = Counterclockwise
+* 1 = Clockwise
+* 0 = Indeterminate / Error
 
 ### normalize_angle()
     normalize_angle(angle)
