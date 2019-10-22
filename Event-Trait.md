@@ -41,6 +41,12 @@ Used to set paths on event nodes which have been flagged as requiring an event p
 
 ## Attributes
 
+### callbacks
+  ```python
+  callbacks = []
+  ```
+List of references to Python callback functions which have been added to this Event trait instance
+
 ### event
   ```python
   event = CoinGroup(switch_first=True, is_separator=False, is_switched=True,
@@ -54,11 +60,11 @@ Refers to the CoinGroup object containing the `SoEventCallback` nodes
   ```
 List of references to `SoEventCallback` nodes which have been added to this Event trait instance
 
-### callbacks
+### handle_events
   ```python
-  callbacks = []
+  handle_events = False
   ```
-List of references to Python callback functions which have been added to this Event trait instance
+Flag to indicate whether or not events are sunk / consumed in event callbacks.  Does not apply to the global event callbacks, `_event_mouse_event()` or `_event_button_event()`.  Rather, it is to be implemented in the inheriting class callbacks, calling `SoEventCallback.setHandled()` if true.
 
 ### path_nodes
   ```python
