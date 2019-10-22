@@ -99,14 +99,20 @@ Returns a boolean indicating whether or not the graph is visible
 Remove a node from the graph
 
 ### set_center()
-    set_center(self, vector)
-Set the center point of the group `SoTransform` node, if it exists.  Point must be in tuple form.
+    set_center(self, point)
+Set the center point of the group `SoTransform` node.  
+`point` - Center point coordinate in tuple form.
 
 ### set_rotation()
     set_rotation(self, center, angle)
-Set the rotation angle of the group transform.  
+Set the rotation angle of the group `SoTransform` node.  
 `Center` - Axis of rotation as a tuple.<br>
 `Angle` - Angle of rotation in radians.
+
+### set_translation()
+    set_translation(self, point)
+Set the translation of the group `SoTransform` node.
+`point` - Total translation expressed as a tuple.
 
 ### set_visibility()
     set_visibility(self, visible=True)
