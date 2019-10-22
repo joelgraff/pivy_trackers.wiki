@@ -27,6 +27,7 @@
 
 ### [Coin](coin-modules)
 * [coin_enums](coin_enums)
+    * [Axis](coin_enums-Axis)
     * [MarkerStyles](coin_enums-MarkerStyles)
     * [MouseEvents](coin_enums-MouseEvents)
     * [NodeTypes](coin_enums-NodeTypes)
