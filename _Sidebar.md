@@ -10,6 +10,7 @@
 # [Module API](Modules)
 ### [Trackers](Modules#trackers)
 * [ContextTracker](ContextTracker)
+* [DragTracker](DragTracker)
 * [GeometryTracker](GeometryTracker)
 * [MarkerTracker](MarkerTracker)
 * [LineTracker](LineTracker)
