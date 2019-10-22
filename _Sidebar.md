@@ -17,7 +17,7 @@
 ### [Traits](Modules#traits)
 * [base](Base-Trait)
 * [enums](trait-enums)
-* [!drag](Drag-Trait) (Unimplemented)
+* [drag](Drag-Trait)
 * [event](Event-Trait)
 * [geometry](Geometry-Trait)
 * [pick](Pick-Trait)
