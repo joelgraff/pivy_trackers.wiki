@@ -8,6 +8,7 @@ Classes defined with in `coin_enums` inherit the [**Const**](const) class.
 
 The API is divided across several classes:
 
+* [`Axis`](coin_enums-Axis)
 * [`MarkerStyles`](coin_enums-MarkerStyles)
 * [`MouseEvents`](coin_enums-MouseEvents)
 * [`NodeTypes`](coin_enums-NodeTypes)
