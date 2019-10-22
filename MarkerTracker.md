@@ -35,6 +35,10 @@ Overload of `Style.set_style()`, setting the coin `SoMarkerSet.markerIndex` attr
     update(self, coordinates=None)
 Update the coordinate values for the MarkerTracker graph
 
+### update_drag_center()
+    update_drag_center(self)
+Update the drag center point for the tracker when drag operations occur.  This is a callback which is passed to the internal [DragTracker](DragTracker) class when instanced.
+
 # Example
 **(requires FreeCAD-specific module dependencies)**
 
