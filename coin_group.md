@@ -105,7 +105,7 @@ Set the center point of the group `SoTransform` node, if it exists.  Point must 
 ### set_rotation()
     set_rotation(self, center, angle)
 Set the rotation angle of the group transform.  
-`Center` - Axis of rotation as a tuple.
+`Center` - Axis of rotation as a tuple.<br>
 `Angle` - Angle of rotation in radians.
 
 ### set_visibility()
