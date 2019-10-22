@@ -12,8 +12,8 @@ The ContextTracker class inherits the [Base](Base-Trait), [Event](Event-Trait), 
 
 ## Attributes
 
-### handle_events
-    handle_events=False
+### handle_select_events
+    handle_select_events=False
 The ContextTracker should never not sink / consume events
 
 ## Methods
