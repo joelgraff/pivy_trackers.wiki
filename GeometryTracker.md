@@ -7,11 +7,13 @@ Refer to the diagram for the [GeometryTracker scenegraph structure](scenegraph#g
 # API
 
 ## Dependencies
-The GeoemtryTracker class inherits the [Base](Base-Trait), [Style](Style-Trait), [Event](Event-Trait), [Pick](Pick-Trait), [Select](Select-Trait), and [Geometry](Geometry-Trait) traits.
+The GeometryTracker class inherits the [Base](Base-Trait), [Style](Style-Trait), [Event](Event-Trait), [Pick](Pick-Trait), [Select](Select-Trait), and [Geometry](Geometry-Trait) traits.
 
 ## Attributes
 
-None
+### DragStyle
+    DragStyle = trait.enums.DragStyle
+Indicates the drag style (the method by which the drag center point is determined) for the tracker.
 
 ## Methods
 
