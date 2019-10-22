@@ -11,9 +11,19 @@ Otherwise, the individual trackers themselves may be instanced directly from the
 # Selection and Dragging
     pivy_trackers.examples.select_drag
 
-The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging.  A simple box consisting of four unconnected markers and lines are created.  Mouse over each marker / line to see highlighting in action.  Click on each element (or over empty space) to select / deselect elements.  Use CTRL+Click to select / deselect multiple elements.
+The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging using a simple box consisting of four unconnected markers and lines are created.  
 
-**DRAGGING NOT YET IMPLEMENTED**
+### Selection Controls:
+
+* Highlight - Move the mouse on / off a visible element.
+* Single selection / deselection - Left click on a visible element.
+* Multiple selection / deselection - CTRL + left click on a visible element.
+
+### Dragging Controls:
+
+* Translation - Left click (hold) and move the mouse
+* Rotation - ALT + left click (hold) and move the mouse
+* Microdragging - Shift + <Alt + > left click (hold) and move the mouse for 1/10th translation / rotation (UNIMPLEMENTED)
 
 # Other Examples
 
