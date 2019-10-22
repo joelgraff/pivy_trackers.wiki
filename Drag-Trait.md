@@ -58,7 +58,7 @@ None
     self.add_mouse_event(self.select_mouse_event)
     self.add_button_event(self.select_button_event)
 
-    set_visibility()
+    self.set_visibility()
 
     self.point = point
     self.update(point)
