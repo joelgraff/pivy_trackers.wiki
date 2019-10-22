@@ -34,7 +34,7 @@ ButtonState object for the third (middle) mouse button
 
 ### buttons
   ```python
-    self.buttons = [self.button1, self.button2, self.button3]
+  self.buttons = [self.button1, self.button2, self.button3]
   ```
 List of ButtonState objects to facilitate iteration
 
