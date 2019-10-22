@@ -16,14 +16,14 @@ Return the bearing from the reference axis to the vector in radians.
 Get the angle between two vectors.  Returns the angle in radians
 
 * `from_vector` - Vector at which rotation begins in tuple form.
-* `to_vector - Vector at which rotation end in tuple form.
+* `to_vector` - Vector at which rotation end in tuple form.
 
 ### get_rotation_dir()
     get_rotation_dir(in_vector, out_vector=coin_enums.Axis.Z)
 Get the direction of rotation rotating between `from_vector` and `to_vector`.
 
 * `from_vector` - Vector at which rotation begins in tuple form.
-* `to_vector - Vector at which rotation end in tuple form.
+* `to_vector` - Vector at which rotation end in tuple form.
 
 Returns:
 
