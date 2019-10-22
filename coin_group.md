@@ -77,6 +77,14 @@ Dumps the structure of the CoinGroup to the console, starting at the `root` node
 Destroy the CoinGroup node graph.  If `parent` is undefined, `self.parent` is assumed.
 Invalid parent results in no action.
 
+### get_center()
+    get_center(self)
+Returns the center of rotation for the group transform as a tuple
+
+### get_translation()
+    get_translation(self)
+Returns the translation for the group transform as a tuple
+
 ### insert_node()
     insert_node(self, node, parent=None)
 
@@ -90,9 +98,15 @@ Returns a boolean indicating whether or not the graph is visible
     remove_node(self, node)
 Remove a node from the graph
 
-### set_transform_center()
-    set_transform_center(self, vector)
+### set_center()
+    set_center(self, vector)
 Set the center point of the group `SoTransform` node, if it exists.  Point must be in tuple form.
+
+### set_rotation()
+    set_rotation(self, center, angle)
+Set the rotation angle of the group transform.  
+`Center` - Axis of rotation as a tuple.
+`Angle` - Angle of rotation in radians.
 
 ### set_visibility()
     set_visibility(self, visible=True)
