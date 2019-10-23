@@ -19,15 +19,15 @@ The select_drag tracker demonstrates basic tracker highlighting, selection, and 
 
 ### Selection Controls:
 
-* Highlight - Move the mouse on / off a visible element.
-* Single selection / deselection - Left click on a visible element.
-* Multiple selection / deselection - CTRL + left click on a visible element.
+* **Highlight:** Move the mouse on / off a visible element.
+* **Single selection / deselection:** Left click on a visible element.
+* **Multiple selection / deselection:** `Ctrl` + left click on a visible element.
 
 ### Dragging Controls:
 
-* Translation - Left click (hold) and move the mouse
-* Rotation - ALT + left click (hold) and move the mouse
-* Microdragging - Shift + <Alt + > left click (hold) and move the mouse for 1/10th translation / rotation (UNIMPLEMENTED)
+* **Translation:** Left click (hold) and move the mouse
+* **Rotation:** `Alt` + left click (hold) and move the mouse
+* **Microdragging:** `Shift` + <`Alt` + > left click (hold) and move the mouse for 1/10th translation / rotation (UNIMPLEMENTED)
 
 # Other Examples
 
