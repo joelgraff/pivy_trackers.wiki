@@ -4,12 +4,16 @@ The `pivy_tracker.examples` module contains examples of pivy trackers designed f
 
 Otherwise, the individual trackers themselves may be instanced directly from the Python console in FreeCAD:
 
-    >>> from pivy_trackers.examples.select_drag.select_drag_tracker import SelectDragTracker
-    >>> tracker = SelectDragTracker(Gui.ActiveDocument.ActiveView)
-    >>> tracker.insert_into_scenegraph(True)
+  ```python
+  from pivy_trackers.examples.select_drag.select_drag_tracker import SelectDragTracker
+  tracker = SelectDragTracker(Gui.ActiveDocument.ActiveView)
+  tracker.insert_into_scenegraph(True)
+  ```
 
 # Selection and Dragging
-    pivy_trackers.examples.select_drag
+  ```pthon
+  pivy_trackers.examples.select_drag
+  ```
 
 The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging using a simple box consisting of four unconnected markers and lines are created.  
 
