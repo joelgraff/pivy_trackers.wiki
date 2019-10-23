@@ -122,11 +122,11 @@ Reference to the `update_drag_center()` callback of the tracker class inheriting
   ```
 ### rotate()
   ```python
-  rotate(self, center_coord, radius_coord)
+  rotate(self, center_coord, radius_coord, micro)
   ```
 ### translate()
   ```python
-  translate(self, start_coord, end_coord)
+  translate(self, start_coord, end_coord, micro)
   ```
 
 # Example
