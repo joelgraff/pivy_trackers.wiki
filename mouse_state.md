@@ -10,65 +10,70 @@ MouseState is implemented as a [Singleton](singleton) to provide a globally-acce
 
 ### alt_down
   ```python
-  self.alt_down = False
+  alt_down = False
   ```
 Boolean indicating whether or not ALT is depressed
 
 ### button1
   ```python
-  self.button1 = ButtonState()
+  button1 = ButtonState()
   ```
 ButtonState object for the first (left) mouse button
 
 ### button2
   ```python
-  self.button2 = ButtonState()
+  button2 = ButtonState()
   ```
 ButtonState object for the second (right) mouse button
 
 ### button3
   ```python
-  self.button3 = ButtonState()
+  button3 = ButtonState()
   ```
 ButtonState object for the third (middle) mouse button
 
 ### buttons
   ```python
-  self.buttons = [self.button1, self.button2, self.button3]
+  buttons = [button1, button2, button3]
   ```
 List of ButtonState objects to facilitate iteration
 
 ### component
   ```python
-  self.component = ''
+  component = ''
   ```
 String name of the node under the mouse cursor (typically `SoLineSet` or `SoMarkerSet` objects)
 
 ### ctrl_down
   ```python
-  self.ctrl_down = False
+  ctrl_down = False
   ```
 Boolean indicating whether or not CTRL is depressed.
 
 ### object
   ```python
-  self.object = None
+  object = None
   ```
 Reference to object under mouse cursor (currently unimplemented)
 
+### prev_position
+  ```python
+  prev_position = ()
+  ```
+
 ### screen_position
   ```python
-  self.screen_position = ()
+  screen_position = ()
   ```
 2-tuple of the mouse cursor screen position in pixels
 
 ### shift_down
   ```python
-  self.shift_down = False
+  shift_down = False
   ```
 ### vector
   ```python
-  self.vector = ()
+  vector = ()
   ```
 Difference between previous world position and current world position after the mouse has moved
 
