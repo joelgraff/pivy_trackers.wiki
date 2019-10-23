@@ -124,10 +124,19 @@ Reference to the `update_drag_center()` callback of the tracker class inheriting
   ```python
   rotate(self, center_coord, radius_coord, micro)
   ```
+Apply a rotation to the transform node as the angle between the vector defined by `center_coord` and `radius_coord` and the +Y axis.
+`start_coord` - The starting coordinate of the rotation radius vector as a tuple
+`end_coord` = The ending coordinate of the rotation radius vector as a tuple
+`micro` = flag indicating a micro-rotation, at 1/10th the total value
+
 ### translate()
   ```python
   translate(self, start_coord, end_coord, micro)
   ```
+Apply a translation to the transform node as the different between `start_coord` and `end_coord`
+`start_coord` - The starting coordinate of the translation as a tuple
+`end_coord` = The ending coordinate of the translation as a tuple
+`micro` = flag indicating a micro-translation, at 1/10th the total value
 
 # Example
 
