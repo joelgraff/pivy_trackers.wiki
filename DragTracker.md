@@ -104,27 +104,43 @@ Reference to the `update_drag_center()` callback of the tracker class inheriting
   ```python
   __init__(self, parent)
   ```
+Constructor
+
 ### drag_button_event()
   ```python
   drag_button_event(self, user_data, event_cb)
   ```
+DragTracker `SoMouseButton` event callback
+
 ### drag_mouse_event()
   ```python
   drag_mouse_event(self, user_data, event_cb)
   ```
+DragTracker `SoLocation2` event callback
+
 ### insert_full_drag()
   ```python
   insert_full_drag(self, node)
   ```
+Inserts a graph with the root at `node` into the full drag graph (`drag.full.top`) of the DragTracker
+
+`node` - root node of the graph to be inserted
+
 ### insert_partial_drag()
   ```python
   insert_partial_drag(self, node, indices)
   ```
+Inserts a graph with the root at `node` into the partial drag graph (`drag.part.top`) of the DragTracker
+
+`node` - root node of the graph to be inserted
+`indices` - list of coordinate indices to be updated by drag operations
+
 ### rotate()
   ```python
   rotate(self, center_coord, radius_coord, micro)
   ```
 Apply a rotation to the transform node as the angle between the vector defined by `center_coord` and `radius_coord` and the +Y axis.
+
 `start_coord` - The starting coordinate of the rotation radius vector as a tuple
 `end_coord` = The ending coordinate of the rotation radius vector as a tuple
 `micro` = flag indicating a micro-rotation, at 1/10th the total value
@@ -134,6 +150,7 @@ Apply a rotation to the transform node as the angle between the vector defined b
   translate(self, start_coord, end_coord, micro)
   ```
 Apply a translation to the transform node as the different between `start_coord` and `end_coord`
+
 `start_coord` - The starting coordinate of the translation as a tuple
 `end_coord` = The ending coordinate of the translation as a tuple
 `micro` = flag indicating a micro-translation, at 1/10th the total value
