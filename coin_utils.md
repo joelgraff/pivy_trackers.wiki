@@ -7,36 +7,50 @@ These utilities are managed / wrapped by other pivy_tracker classes and should g
 # API
 
 ### add_child()
-    add_child(node_class, parent, name='')
+  ```python
+  add_child(node_class, parent, name='')
+  ```
 Adds a child node of type `node_class` to `parent`, named as `name`.  If `name` is empty, the string identifier for `node_class` is substituted.
 
 For valid parents, uses `insert_child` to delay insertion pending graph traversals.
 
-### insert_child()
-    insert_child(node, parent, index=-1)
-Inserts `nod` into `parent`.  If `index` is non-negative, `node` will be inserted before the node at `index` in `parent`.
-
 ### describe()
-    describe(node)
+  ```python
+  describe(node)
+  ```
 Returns a string describing a node and it's most relevant attributes.  Used by `coin_utils.dump_node()`
-a
+
 ### dump_node()
-    dump_node(node)
+  ```python
+  dump_node(node)
+  ```
 Returns a string describing the structure of `node` and it's children for console output
 
+### insert_child()
+  ```python
+  insert_child(node, parent, index=-1)
+  ```
+Inserts `node` into `parent`.  If `index` is non-negative, `node` will be inserted before the node at `index` in `parent`.
+
 ### get_rotation()
-    get_rotation(center, angle)
+  ```python
+  get_rotation(angle, center)
+  ```
 Return a coin3D `SbRotation` object using the provided point of rotation and angle
 
-* `center` - The center point, or point of rotation in tuple form.
 * `angle` - The angle of rotation in radians.
+* `center` - The center point, or point of rotation in tuple form.
 
 ### remove_child()
-    remove_child(node, parent)
+  ```python
+  remove_child(node, parent)
+  ```
 Removes `node` from `parent`.  Removal is delayed to avoid conflict with scenegraph traversals
 
 ### search()
-    search(node, parent)
+  ```python
+  search(node, parent)
+  ```
 Returns a `SoSearchAction` object which searches for `node` in `parent`.
 
 # Example
