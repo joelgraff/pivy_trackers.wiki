@@ -12,11 +12,11 @@ The Geometry trait depends on the [Base](Base-Trait) and [Style](Style-Trait) tr
 ## Prototypes
 The following prototypes provided by the Base and Style traits are defined:
   ```python
-  base
-  active_style
-  name
+  base = None
+  active_style = None
+  name = ''
 
-  set_visibility()
+  def set_visibility()
   ```
 ## Attributes
 
@@ -52,9 +52,9 @@ Set the passed coordinates as the value(s) of the `coordinate` node.
 
 `coordinate` may be either a single or list of, `Iterable` data structure(s).  Structures are converted to Python tuples if not already in that form.
 
-### get()
+### get_coordinates()
   ```python
-  get(self, _dtype=tuple)
+  get_coordinates(self, _dtype=tuple)
   ```
 Returns a list of the coordinate value(s) stored in `coordinate` (specifically, `SoCoordinate3.point.getValues()`) as a list of iterable objects.  The type of iterable may be specified with `_dtype`.
 
