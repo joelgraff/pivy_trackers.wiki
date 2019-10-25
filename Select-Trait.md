@@ -49,59 +49,78 @@ The following prototypes from Base, Style, and Event are defined:
 ## Attributes
 
 ### handle_select_events
-    handle_events = True
+  ```python
+  handle_events = True
+  ```
 Boolean indicating whether or not Select events are handled (sunk) with this callback.  Set to False to allow `SoEventCallback` nodes later in the graph traversal to also receive these events
 
 ### select
-    select = coin.SoType.fromName("SoFCSelection").createInstance()
+  ```python
+  select = coin.SoType.fromName("SoFCSelection").createInstance()
+  ```
 Reference to `SoFCSelection` node inserted directly into the graph's `base.top` group.
 
 ## Methods
 
 ### __init__()
-    __init__(self)
+  ```python
+  __init__(self)
+  ```
 Object initialization.  Adds `SoFCSelection` node to graph
 
 ### do_multi_select()
-    do_multi_select(self)
+  ```python
+  do_multi_select(self)
+  ```
 Performs multi-selection.  Called internally from Select event callbacks.
 
 ### do_single_select()
-    do_single_select(self)
+  ```python
+  do_single_select(self)
+  ```
 Performs single-selection.  Called internally from Select event callbacks.
 
 ### is_selected()
-    is_selected(self)
+  ```python
+  is_selected(self)
+  ```
 Returns boolean indicating whether or not tracker is selected.
 
 ### select_button_event()
-    select_button_event(self, user_data, event_cb)
+  ```python
+  select_button_event(self, user_data, event_cb)
+  ```
 Select `SoMouseButtonEvent` callback
 
 ### select_mouse_event()
-    select_mouse_event(self, user_data, event_cb)
+  ```python
+  select_mouse_event(self, user_data, event_cb)
+  ```
 Select `SoLocation2` event callback
 
 ### update_highlight()
-    update_highlight(self)
+  ```python
+  update_highlight(self)
+  ```
 Updates object highlighting on mouse over.  Called internally from Select event callbacks.
 
 
 # Example
+  ```python
+  from pivy_trackers.trait.base import Base
+  from pivy_trackers.trait.event import Event
+  from pivy_trackers.trait.select import Select
 
-    from pivy_trackers.trait.base import Base
-    from pivy_trackers.trait.event import Event
-    from pivy_trackers.trait.select import Select
+  class my_select_tracker(Base, Event, Select):
 
-    class my_select_tracker(Base, Event, Select):
+  def __init__(self):
 
-    def __init__(self):
+      super().__init__(name='my_tracker', parent=None)
 
-        super().__init__(name='my_tracker', parent=None)
-
-        #Create some geometry
-        self.marker = MarkerTracker(name='my_marker', point=(0.0, 0.0, 0.0), parent=self.base)
-        self.line = LineTracker(
-                        name='my_line', 
-                        point=[(0.0, 0.0, 0.0), (100.0, 100.0, 100.0)], 
-                        parent=self.base)
+      #Create some geometry
+      self.marker = MarkerTracker(name='my_marker', point=(0.0, 0.0, 0.0), parent=self.base)
+      self.line = LineTracker(
+                      name='my_line', 
+                      point=[(0.0, 0.0, 0.0), (100.0, 100.0, 100.0)], 
+                      parent=self.base)
+  ```
