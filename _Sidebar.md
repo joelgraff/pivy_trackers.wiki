@@ -21,6 +21,7 @@
 * [drag](Drag-Trait)
 * [event](Event-Trait)
 * [geometry](Geometry-Trait)
+* [message](Message-Trait)
 * [pick](Pick-Trait)
 * [!publisher](Publisher-Trait)
 * [select](Select-Trait)
