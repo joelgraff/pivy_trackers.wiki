@@ -16,6 +16,7 @@ Drag defines prototypes implemented in the [Base](Base), [Select](Select), and [
   base = None
   name = ''
   mouse_state = None
+  view_state = None
   select = None
 
   def is_selected(self)
@@ -43,6 +44,11 @@ None
   drag_mouse_event(self, user_data, event_cb)
   ```
 `drag_mouse_event()` is a `SoLocation2` pathed event that is called to initiate dragging operations.  It is called only once at the start of a drag operation when a tracker is specifically picked with the mouse.
+
+  ```python
+  drag_button_event(self, user_data, event_cb)
+  ``
+`drag_button_event()` is a `SoMouseButton` pathed event that is called at the end of a drag operation, before the `DragTracker` class event.
 
 # Example
 
