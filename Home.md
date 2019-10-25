@@ -6,7 +6,7 @@
 ## Installing
 
 Installation is straightforward.  
-Simply **clone the project** into a path visible through your project's top-level module:
+Simply clone the project into a path visible through your project's top-level module:
 
 ```bash
 cd /my/project/top/module/path
