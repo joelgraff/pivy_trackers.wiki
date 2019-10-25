@@ -38,11 +38,13 @@ The following prototypes from Base, Style, and Event are defined:
   ```
 ## Static members
 
-    #Reference to the node that is currently highlighted.
-    highlight_node = None
+  ```python
+  #Reference to the node that is currently highlighted.
+  highlight_node = None
 
-    #List of currently selected elements.
-    selected = []
+  #List of currently selected elements.
+  selected = []
+  ```
 
 ## Attributes
 
