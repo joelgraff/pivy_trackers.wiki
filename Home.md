@@ -42,7 +42,7 @@ Check out the [**Traits**](Modules#Traits) documentation to learn more.
 
 **Pivy_trackers** are also designed to work in layers of complexity.  A basic tracker might be a [`MarkerTracker`](MarkerTracker) or [`LineTracker`](LineTracker) (both included by default in the library).  However, **custom tracker classes may be built** that may contain any number of these trackers or modify default selection / dragging / styling behaviors accordingly.  
 
-Check out the [**custom classes**](Customizing) documentation to learn more.
+Check out the [**Examples**](Examples) documentation to learn more.
  
 ***
 ## Dependencies
