@@ -47,7 +47,7 @@ None
 
   ```python
   drag_button_event(self, user_data, event_cb)
-  ``
+  ```
 `drag_button_event()` is a `SoMouseButton` pathed event that is called at the end of a drag operation, before the `DragTracker` class event.
 
 # Example
