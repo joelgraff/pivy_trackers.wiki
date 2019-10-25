@@ -10,25 +10,32 @@ Two instance-specific callbacks are provided to manage object-specific selection
 
 ## Dependencies
 
-The Select trait depends upon the [Base](Base-Trait), [Style](Style-Trait), and [Event](Event-Trait) traits.
+The Select trait depends upon the [Base](Base-Trait), [Style](Style-Trait), [Event](Event-Trait) and [Geometry](Geometry-Trait) traits.
 
 ## Prototypes
 
 The following prototypes from Base, Style, and Event are defined:
 
-    #Base Prototypes
-    base
-    mouse_state
-    name
-    names
+  ```python
+  #Base Prototypes
+  base = None
+  mouse_state = None
+  name = ''
+  names = []
 
-    #Style Prototypes
-    coin_style
-    set_style(self, style=None, draw=None, color=None)
+  #Style Prototypes
+  coin_style = None
+  def set_style(self, style=None, draw=None, color=None)
 
-    #Event Prototypes
-    event
+  #Event Prototypes
+  event = None
 
+  #Geometry Prototypes
+  geometry = None
+
+  def get_coordinates(self, _dtype=tuple)
+  def update(self, coordinates)
+  ```
 ## Static members
 
     #Reference to the node that is currently highlighted.
