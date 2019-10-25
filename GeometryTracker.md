@@ -27,6 +27,12 @@ Parameters:
 * add_callback - add a `SoEventCallback` node to the graph.  Useful only if a path is applied.
 * pathed - Enforce event pathing.  Forced to true if `add_callback` is True.
 
+### notify_geometry()
+  ```python
+  notify_geometry(self, message)
+  ```
+Override of `Message` trait class method.  Used to provide geometry update notifications for linked geometry
+
 # Example
 
     from pivy_trackers.trait.coin.coin_enums import NodeTypes as Nodes
