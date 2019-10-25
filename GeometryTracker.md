@@ -7,18 +7,22 @@ Refer to the diagram for the [GeometryTracker scenegraph structure](scenegraph#g
 # API
 
 ## Dependencies
-The GeometryTracker class inherits the [Base](Base-Trait), [Style](Style-Trait), [Event](Event-Trait), [Pick](Pick-Trait), [Select](Select-Trait), and [Geometry](Geometry-Trait) traits.
+The GeometryTracker class inherits the [Base](Base-Trait), [Style](Style-Trait), [Message](Message-Trait), [Event](Event-Trait), [Pick](Pick-Trait), [Select](Select-Trait), and [Geometry](Geometry-Trait) traits.
 
 ## Attributes
 
 ### DragStyle
-    DragStyle = trait.enums.DragStyle
+  ```python
+  DragStyle = trait.enums.DragStyle
+  ```
 Indicates the drag style (the method by which the drag center point is determined) for the tracker.
 
 ## Methods
 
 ### add_node_events()
-    add_node_events(self, node=None, add_callback=False, pathed=True)
+  ```python
+  add_node_events(self, node=None, add_callback=False, pathed=True)
+  ```
 Add `SoEventCallback` nodes and Select trait callback references to the graph.
 Must be called by the inheriting class to enable node events.
 
@@ -35,18 +39,20 @@ Override of `Message` trait class method.  Used to provide geometry update notif
 
 # Example
 
-    from pivy_trackers.trait.coin.coin_enums import NodeTypes as Nodes
-    from pivy_trackers.geometry_tracker import GeometryTracker
+  ```python
+  from pivy_trackers.trait.coin.coin_enums import NodeTypes as Nodes
+  from pivy_trackers.geometry_tracker import GeometryTracker
 
-    class MyGeometryTracker(GeometryTracker):
+  class MyGeometryTracker(GeometryTracker):
 
-        def __init__(self, name, point):
+      def __init__(self, name, point):
 
-            super().__init__(name=name, parent=parent)
+          super().__init__(name=name, parent=parent)
 
-            #build node structure for the tracker
-            self.marker = self.geometry.add_node(Nodes.MARKER_SET, name)
+          #build node structure for the tracker
+          self.marker = self.geometry.add_node(Nodes.MARKER_SET, name)
 
-            self.set_style()
-            self.set_visibility(True)
-            self.update(self.point)
+          self.set_style()
+          self.set_visibility(True)
+          self.update(self.point)
+  ```
