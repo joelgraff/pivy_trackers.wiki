@@ -12,7 +12,7 @@ Simply **clone the project** into a path visible through your project's top-leve
 cd /my/project/top/module/path
 git clone https://github.com/joelgraff/pivy_trackers.git
 ```
-Then **access `pivy_trackers` classes as a top-level import**:
+Then access `pivy_trackers` classes as a top-level import:
 
 ```python
 from pivy_trackers.base import Base
