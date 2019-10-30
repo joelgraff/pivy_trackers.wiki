@@ -10,7 +10,17 @@ A typical message passes a reference to the message sender, the message type, th
 
 The MessageTypes class definition in the [message_types]](message_types) module and requires objects which inherit the [Message](Message-Trait) trait class.
 
-## Static Methods
+## Static Methods (Module-level)
+
+  ```python
+  geoemtry_message(sender, data)
+  ```
+Convenience factory method for creating messages intended for geometry updates
+
+  ```python
+  ui_message(sender, data)
+  ```
+Convenience factory method for creating messages intended for user interface updates
 
 ## Attributes
 
