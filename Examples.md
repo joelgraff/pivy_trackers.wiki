@@ -7,7 +7,7 @@ Otherwise, the individual trackers themselves may be instanced directly from the
 **note:** It may be necessary to "fit the view" (click the magnifying glass icon) to bring the tracker into view after generation.
 
 # SelectDragTracker
-  ```pthon
+  ```python
   pivy_trackers.examples.select_drag
   ```
 
