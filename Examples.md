@@ -15,7 +15,7 @@ The select_drag tracker demonstrates basic tracker highlighting, selection, and 
 
 <figure>
 <img src="images/select_drag_single.gif" width="49%" float="left"alt="select drag">
-<figcaption>select and drag</figcaption>
+<figcaption alignment="bottom">select and drag</figcaption>
 </figure>
 <figure>
 <img src="images/select_drag_multiple.gif" width="49%" float="right">
