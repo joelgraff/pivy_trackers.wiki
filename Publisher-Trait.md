@@ -1,4 +1,4 @@
-# Overview (DEPRECATED)
+# Overview
 
 The Publisher class is used in tandem with the [Subscriber class](subscriber_events) to provide object-level event notification and handling.  This level of communication happens strictly within Python, apart from Coin3D and enables interaction between tracker objects, as well as UI elements.
 
