@@ -26,7 +26,7 @@
 * [publisher](Publisher-Trait)
 * [select](Select-Trait)
 * [style](Style-Trait)
-* [!subscriber](Subscriber-Trait)
+* [subscriber](Subscriber-Trait)
 
 ### [Coin](coin-modules)
 * [coin_enums](coin_enums)
