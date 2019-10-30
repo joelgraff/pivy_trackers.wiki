@@ -45,6 +45,7 @@
 ### [Support](support-modules)
 * [button_state](button_state)
 * [const](const)
+* [message_types](message_types)
 * [mouse_state](mouse_state)
 * [!publisher_events](publisher_events)
 * [singleton](singleton)
