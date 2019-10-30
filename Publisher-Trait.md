@@ -12,41 +12,66 @@ The publisher / subscriber pattern implemented here is generic.  Though it used 
 ## Attributes
 
 ### counter (Static)
-    Publisher.counter = 0
+  ```python
+  counter = 0
+  ```
 Class-level counter provided for unique ID naming
 
 ### event_callbacks
-    self.event_callbacks = {}
+  ```python
+  event_callbacks = {}
+  ```
 Dictionary containing references to callbacks to which the object may dispatch event notifications.
 The dictionary consists of nested dictionaries of callbacks.  Each sub-dictionary is keyed to the event type as defined in PublisherEvents.  Each callback is keyed to it's own reference in the sub-dictionary.
 
 ### pub_id
-    self.pub_id = Publisher.counter
+  ```python
+  pub_id = Publisher.counter
+  ```
 Default id value for each Publisher instance
 
 ## Methods
 
 ### __init__()
-    Publisher.__init__(self):
+  ```python
+  __init__(self):
+  ```
 Initializes the publisher class attributes, incrementing the class counter.
 
 ### get_subscribers()
-    self.get_subscribers(self, events = 0)
-Returns a list all callbacks registered for the specified events.  Events can be compounded by bit-wise AND operations.
+  ```python
+  get_subscribers(self, events = None)
+  ```
+Returns a list all callbacks registered for the specified events, passed as a single value or a list.  Multiple events must be specified separately as a list.
 
 ### register()
-    self.register(self, who, events, callback=None)
-Registers `who` for notification of `events` by triggering `callback`.
-`events` may be a list of events.
-`callback` may be None, in which case, it is assumed `who` has a method named `notify()`
+  ```python
+  register(self, who, events, callback=None)
+  ```
+Registers an object for notification of specified events via a referenced callback method
+
+* `who` - an object which inherits [Subscriber](Subscriber-Trait)
+* `events` - a single event or list of events
+* `callback` - a reference to a callback method.  If None, `notify()` is assumed.
 
 ### unregister()
-   self.unregister(self, who, events)
-Unregisters `who` from `events`.
+  ```python
+  unregister(self, who, events)
+  ```
+Unregisters an object from a specified event or events.
+
+* `who` a reference to a previously-registered [Subscriber](Subscriber-Trait) object.
+* `events` a single event or list of events from which the object shall be unregistered.
 
 ### dispatch()
-    self.dispatch(self, event, message, verbose=False)
-Dispatches `message` to the events indicated by `event`.  If `verbose`, dispatch outputs who is sending what on which events.
+  ```python
+  dispatch(self, events, message, verbose=False)
+  ```
+Dispatches a message to one or several events.
+
+* `events` - An event or list of events on which to dispatch the message.
+* `message` - A message object
+* `verbose` - Flag dictating console output prior to message dispatch.
 
 # Example
 
