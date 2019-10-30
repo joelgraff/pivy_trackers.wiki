@@ -10,7 +10,7 @@ Enumerants are indexed by powers of two, permitting combining multiple message t
 
 ## Dependencies
 
-The MessageTypes class inherits [Singleton](singleton) as it's metaclass.
+The MessageTypes class inherits [Singleton](singleton) as its metaclass.
 
 ## Member Classes
 
