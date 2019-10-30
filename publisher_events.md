@@ -1,4 +1,4 @@
-# Overview
+# Overview (DEPRECATED)
 
 The PublisherEvents class provides event definitions to be used in tandem with the [Publisher](Publisher-Trait) and [Subscriber](Subscriber-Trait) trait classes.  Together, these classes form an inter-object messaging system modeled on the well-documented publisher / subscriber pattern.
 
