@@ -24,6 +24,12 @@ Default method by which the drag style is computed in the [LineTracker.update_dr
   ```
 Reference to the coin `SoLineSet` node
 
+### linked_markers
+  ```python
+  linked_markers = {}
+  ```
+Stores references to markers linked to line points as a Python `dict`.  Format is `marker reference: index` where `index` is an integer indicating the coordinate index the marker updates in the `SoCoordinate3` node.
+
 ### points
   ```python
   points = points
@@ -37,6 +43,11 @@ A list of points (3-tuples) for the line definition.
   __init__(self, name, points, parent, view=None)
   ```
 Initializes the [`LineTracker`](LineTracjer), applying the list of points (in tuple form) to the underlying `SoCoordinate3` node.
+
+### link_marker()
+  ```python
+  link_marker(self, marker, index)
+  ```
 
 ### update()
   ```python
