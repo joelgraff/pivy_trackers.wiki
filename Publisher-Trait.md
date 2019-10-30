@@ -4,9 +4,10 @@ The Publisher class is used in tandem with the [Subscriber class](subscriber_eve
 
 Object-level events make it possible to update UI controls (like text boxes) based on changes which occur in a tracker, or vice-versa.
 
-The publisher / subscriber pattern is well-documented and used here with a custom event definition class, [PublisherEvents](publisher_events)
-
 # API
+
+## Dependencies
+The publisher / subscriber pattern implemented here is generic.  Though it used with the [Message](Message-Trait), [MessageTypes](message_types) and [MessageData](message_data) classes, it does not depend on them.
 
 ## Attributes
 
