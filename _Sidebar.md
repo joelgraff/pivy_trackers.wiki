@@ -2,7 +2,8 @@
 * [Home][home]
 * [Examples](Examples)
     * [Overview](Examples#overview)
-    * [Select / Drag](Examples#selection-and-dragging)
+    * [SelectDragTracker](Examples#selectdragtracker)
+    * [SelectDrakLinkedTracker](Examples#selectdraglinkedtracker)
     * [Other](Examples#other-examples)
 * [Tutorials]
 * [Gallery]
