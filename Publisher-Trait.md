@@ -49,7 +49,6 @@ Unregisters `who` from `events`.
 Dispatches `message` to the events indicated by `event`.  If `verbose`, dispatch outputs who is sending what on which events.
 
 # Example
-**self-sufficient**
 
   ```python
   import types
