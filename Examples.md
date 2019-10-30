@@ -13,17 +13,9 @@ Otherwise, the individual trackers themselves may be instanced directly from the
 
 The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging using a simple box consisting of four unconnected markers and lines are created.  
 
-<div style="margin: 0 auto; text-align: center; overflow: hidden;">
-<div float="left">
-<img src="images/select_drag_single.gif" width="49%" alt="select drag">
-select and drag
-</div>
+<img src="images/select_drag_single.gif" width="49%" float="left" alt="select drag">
+<img src="images/select_drag_multiple.gif" width="49%" float="right" alt"multiple select drag">
 
-<div float="right">
-<img src="images/select_drag_multiple.gif" width="49%">
-multi
-</div>
-</div>
 Import it using the FreeCAD Python console:
 
   ```python
