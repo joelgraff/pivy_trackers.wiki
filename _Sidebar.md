@@ -48,7 +48,6 @@
 * [message_data](message_data)
 * [message_types](message_types)
 * [mouse_state](mouse_state)
-* [!publisher_events](publisher_events) DEPRECATED
 * [singleton](singleton)
 * [!smart_tuple](smart_tuple)
 * [todo](todo)
