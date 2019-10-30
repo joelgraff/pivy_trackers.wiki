@@ -42,12 +42,19 @@ A list of points (3-tuples) for the line definition.
   ```python
   __init__(self, name, points, parent, view=None)
   ```
-Initializes the [`LineTracker`](LineTracjer), applying the list of points (in tuple form) to the underlying `SoCoordinate3` node.
+Initializes the [`LineTracker`](LineTracker), applying the list of points (in tuple form) to the underlying `SoCoordinate3` node.
 
 ### link_marker()
   ```python
   link_marker(self, marker, index)
   ```
+Links a [MarkerTracker](MarkerTracker) to a line coordinate, updating that coordinate the line's `SoCoordinate3` node when the marker is updated.  A marker cannot be linked more than once.  The marker and line trackers are registered with each other, ensuring two-way communications using the [Message](Message-Trait) trait class.
+
+### notify_geometry()
+  ```python
+  notify_geometry(self, message)
+  ```
+Notification callback for messages of the type `MessageTypes.INTERNAL._GEOMETRY`.  Incoming geometry updates must have the same number of coordinates as are currently defined in the LineTracker's `SoCoordinate3` node.  Updates from linked markers are also managed in this method.
 
 ### update()
   ```python
@@ -78,7 +85,7 @@ Update the drag center point for rotation based on the style specified in [drag_
           super().__init__('MyLineTracker', Gui.ActiveDocument.ActiveView)
 
           self.line_tracker = \
-              LineTracker('line_tracer', [(0.0, 0.0, 0.0), (100.0, 100.0, 0.0)], self.base)
+              LineTracker('line_tracker', [(0.0, 0.0, 0.0), (100.0, 100.0, 0.0)], self.base)
 
           self.set_visibility()
           self.insert_into_scenegraph(True)
