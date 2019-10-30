@@ -15,6 +15,9 @@ The select_drag tracker demonstrates basic tracker highlighting, selection, and 
 
 <figure>
 <img src="images/select_drag_single.gif" width="49%" float="left">
+<figcaption>select</figcaption>
+</figure>
+<figure>
 <img src="images/select_drag_multiple.gif" width="49%" float="right">
 </figure>
 Import it using the FreeCAD Python console:
