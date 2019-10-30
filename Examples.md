@@ -6,7 +6,7 @@ Otherwise, the individual trackers themselves may be instanced directly from the
 
 **note:** It may be necessary to "fit the view" (click the magnifying glass icon) to bring the tracker into view after generation.
 
-# Selection and Dragging with SelectDragTracker
+# SelectDragTracker
   ```pthon
   pivy_trackers.examples.select_drag
   ```
@@ -33,7 +33,7 @@ Import it using the FreeCAD Python console:
 * **Rotation:** `Alt` + left click (hold) and move the mouse
 * **Microdragging:** `Shift` + <`Alt` + > left click (hold) and move the mouse for 1/10th translation / rotation (UNIMPLEMENTED)
 
-# Linked Selection and Dragging with SelectDragLinkedTracker
+# SelectDragLinkedTracker
 
 **EXPERIMENTAL**
 
