@@ -23,7 +23,7 @@
 * [geometry](Geometry-Trait)
 * [message](Message-Trait)
 * [pick](Pick-Trait)
-* [!publisher](Publisher-Trait)
+* [publisher](Publisher-Trait)
 * [select](Select-Trait)
 * [style](Style-Trait)
 * [!subscriber](Subscriber-Trait)
