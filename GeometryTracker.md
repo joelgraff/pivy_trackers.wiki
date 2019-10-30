@@ -1,13 +1,13 @@
 # Overview
 
-The GeometryTracker class is a basic tracker implementation for creating a fully-featured tracker.  The implementation is straightforward and is intended as a superclass for inheritance in a custom tracker.
+The GeometryTracker class is a basic tracker implementation for creating a fully-featured tracker.  The implementation is straightforward and is intended as a superclass for inheritance in a custom tracker which renders interactive 2D geometry in a view.
 
 Refer to the diagram for the [GeometryTracker scenegraph structure](scenegraph#geometry-tracker-structure) for more information.
 
 # API
 
 ## Dependencies
-The GeometryTracker class inherits the [Base](Base-Trait), [Style](Style-Trait), [Message](Message-Trait), [Event](Event-Trait), [Pick](Pick-Trait), [Select](Select-Trait), and [Geometry](Geometry-Trait) traits.
+The GeometryTracker class inherits the [Base](Base-Trait), [Message](Message-Trait), [Style](Style-Trait),  [Geometry](Geometry-Trait), [Event](Event-Trait), [Pick](Pick-Trait), [Select](Select-Trait), and [Drag](Drag-Trait) trait classes.
 
 ## Attributes
 
@@ -35,7 +35,17 @@ Parameters:
   ```python
   notify_geometry(self, message)
   ```
-Override of `Message` trait class method.  Used to provide geometry update notifications for linked geometry
+Override of `Message` trait class method.  Used to provide geometry update notifications for linked geometry.
+
+### update()
+  ```python
+  update(self, coordinates, notify=True)
+  ```
+Updates the `SoCoordinate3` node using the passed coordinates.  Early termination if the passed coordinates are identical to those in the `SoCoordinate3`.  Also dispatches an update message if desired.
+
+Parameters:
+* `coordinates` - A list of world coordinates in tuple form.
+* `notify` - Should update be dispatched as a message to registered subscribers?  Default True.
 
 # Example
 
