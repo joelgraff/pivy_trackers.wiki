@@ -1,21 +1,25 @@
 # Overview
 
-The `pivy_tracker.examples` module contains examples of pivy trackers designed for use in FreeCAD.  Each example contains a 'command' and 'task' class module which may be used directly in a FreeCAD Python workbench.  Simply import the 'command' module class into a workbench's `init_gui.py` file to begin testing with it.  
+The `pivy_tracker.examples` module contains examples of pivy trackers designed for use in FreeCAD.  Each example contains a 'command' and 'task' class module which may be used directly in a FreeCAD Python workbench.  Simply import the 'command' module class into a workbench's `init_gui.py` file to begin testing with it.
 
-Otherwise, the individual trackers themselves may be instanced directly from the Python console in FreeCAD:
+Otherwise, the individual trackers themselves may be instanced directly from the Python console in FreeCAD, as noted in each example's documentation.
+
+**note:** It may be necessary to "fit the view" (click the magnifying glass icon) to bring the tracker into view after generation.
+
+# Selection and Dragging with SelectDragTracker
+  ```pthon
+  pivy_trackers.examples.select_drag
+  ```
+
+The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging using a simple box consisting of four unconnected markers and lines are created.  
+
+Import it using the FreeCAD Python console:
 
   ```python
   from pivy_trackers.examples.select_drag.select_drag_tracker import SelectDragTracker
   tracker = SelectDragTracker(Gui.ActiveDocument.ActiveView)
   tracker.insert_into_scenegraph(True)
   ```
-
-# Selection and Dragging
-  ```pthon
-  pivy_trackers.examples.select_drag
-  ```
-
-The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging using a simple box consisting of four unconnected markers and lines are created.  
 
 ### Selection Controls:
 
@@ -29,6 +33,19 @@ The select_drag tracker demonstrates basic tracker highlighting, selection, and 
 * **Rotation:** `Alt` + left click (hold) and move the mouse
 * **Microdragging:** `Shift` + <`Alt` + > left click (hold) and move the mouse for 1/10th translation / rotation (UNIMPLEMENTED)
 
+# Linked Selection and Dragging with SelectDragLinkedTracker
+
+**EXPERIMENTAL**
+
+Similar to SelectDragTracker, SelectDragLinkedTracker demonstrates how to link trackers together such that changes in one will affect others.
+
+Import it using the FreeCAD Python console:
+
+  ```python
+  from pivy_trackers.examples.select_drag.select_drag_tracker import SelectDragTracker
+  tracker = SelectDragTracker(Gui.ActiveDocument.ActiveView)
+  tracker.insert_into_scenegraph(True)
+  ```
 # Other Examples
 
 Other examples may be found in the Example section of the [Trackers](Modules#trackers) and [Traits](Modules#traits) classes documented in the [Module API](Modules).  Note that most examples found there are not self-contained and are, thus, not complete.
