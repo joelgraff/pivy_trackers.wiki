@@ -13,50 +13,68 @@ The MarkerTracker Class inherits the [GeometryTracker](GeometryTracker) class.
 ## Attributes
 
 ### marker
-    marker = self.geometry.add_node(coin_enums.NodeTypes.MARKER_SET, name)
+  ```python
+  marker = self.geometry.add_node(coin_enums.NodeTypes.MARKER_SET, name)
+  ```
 Reference to the `SoMarkerSet` node in the Geometry trait graph
 
 ### point
-    point = tuple()
+  ```python
+  point = tuple()
+  ```
 Point (or list of points) in tuple form applied to the `geometry.coordinate` node
 
 ## Methods
 
 ### __init__()
-    __init__(self, name, point, parent)
+  ```python
+  __init__(self, name, point, parent)
+  ```
 Initialize the MarkerTracker class, defining the marker point(s), it's name, and parent node.
 Also ensures marker node is visible, and style is set.
 
+### notify_geometry()
+  ```python
+  notify_geometry(self, message)
+  ```
+Message notification callback for `MessageTypes.INTERNAL._GEOMETRY` messages.  If more than one coordinate is passed, only the first is used.  Coordinates must be world coordinates passed as a list of tuples.  Also handles updates from [LineTracker](LineTracker) objects to which the MarkerTracker is linked.
+
 ### set_style()
-    set_style(self, style=None, draw=None, color=None)
+  ```python
+  set_style(self, style=None, draw=None, color=None)
+  ```
 Overload of `Style.set_style()`, setting the coin `SoMarkerSet.markerIndex` attribute according to the value specified in `style`
 
 ### update()
-    update(self, coordinates=None)
+  ```python
+  update(self, coordinates=None)
+  ```
 Update the coordinate values for the MarkerTracker graph
 
 ### update_drag_center()
-    update_drag_center(self)
+  ```python
+  update_drag_center(self)
+  ```
 Update the drag center point for the tracker when drag operations occur.  This is a callback which is passed to the internal [DragTracker](DragTracker) class when instanced.
 
 # Example
 **(requires FreeCAD-specific module dependencies)**
 
-    import FreeCADGui as Gui
+  ```python
+  import FreeCADGui as Gui
 
-    from pivy_trackers.tracker.context_tracker import ContextTracker
-    from pivy_trackers.tracker.marker_tracker import MarkerTracker
+  from pivy_trackers.tracker.context_tracker import ContextTracker
+  from pivy_trackers.tracker.marker_tracker import MarkerTracker
 
+  class MyMarkerTracker(ContextTracker):
 
-    class MyMarkerTracker(ContextTracker):
+      def __init__(self):
 
-        def __init__(self):
+          super().__init__('MyMarkerTracker', Gui.ActiveDocument.ActiveView)
 
-            super().__init__('MyMarkerTracker', Gui.ActiveDocument.ActiveView)
+          self.marker_tracker = \
+              MarkerTracker('mt', (0.0, 0.0, 0.0), self.base)
 
-            self.marker_tracker = \
-                MarkerTracker('mt', (0.0, 0.0, 0.0), self.base)
-
-            self.set_visibility()
-            self.insert_into_scenegraph(True)
-    
+          self.set_visibility()
+          self.insert_into_scenegraph(True)
+  ```
