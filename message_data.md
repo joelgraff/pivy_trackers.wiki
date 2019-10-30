@@ -13,7 +13,7 @@ The MessageTypes class definition in the [message_types]](message_types) module 
 ## Static Methods (Module-level)
 
   ```python
-  geoemtry_message(sender, data)
+  geometry_message(sender, data)
   ```
 Convenience factory method for creating messages intended for geometry updates
 
