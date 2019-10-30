@@ -44,6 +44,11 @@ Import it using the FreeCAD Python console:
 
 Similar to SelectDragTracker, SelectDragLinkedTracker demonstrates how to link trackers together such that changes in one will affect others.
 
+<img src="images/select_drag_linked_single.gif" alt="select drag linked">|
+Coming Soon!
+:---:|:---:
+|Single Linked Select and Drag | Multiple Linked Select and Drag|
+
 Import it using the FreeCAD Python console:
 
   ```python
