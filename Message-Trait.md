@@ -132,6 +132,7 @@ Convenience function to unregister a previously-registered object from `MessageT
 
   #register the second and third messagers with the first.
   #use the MessageTypes.CUSTOM object directly
+
   first_messager.register(
       second_messager, MessageTypes.CUSTOM.MY_FIRST_CUSTOM_MESSAGE)
 
@@ -145,14 +146,17 @@ Convenience function to unregister a previously-registered object from `MessageT
           MessageTypes.CUSTOM.MY_SECOND_CUSTOM_MESSAGE
       ]
   )
+
   #create the message data objects.
   #use the _type_one and _type_two references to the CUSTOM attributes
+
   first_message = MessageData(first_messager, _type_one, (1,2,3))
   second_message = MessageData(first_messager, _type_two, (4,5,6))
   third_message = MessageData(first_messager, [_type_one, _type_three], (7,8,9))
 
   #dispatch messages using the MessageData objects
   #using the MessageType.CUSTOM references stored in the message data
+
   print('\n\t=====FIRST MESSAGE TEST====\n')
   first_messager.dispatch(first_message, first_message.message_type, True)
 
