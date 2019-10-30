@@ -6,7 +6,7 @@ Support modules provide additional classes and functions that are used throughou
 
 * [button_state](button_state) - Tracks the state of the mouse buttons.  Used by [mouse_state](mouse_state)
 * [const](const) - Superclass to inherit for defining classes with constant behaviors
-* [message_types](message_types) - Types of messages which may be used for inter-object messaging.  Used by [Message](message) trait class
+* [message_types](message_types) - Enumerants of types for inter-object messaging.  Used by [Message](message) trait class
 * [mouse_state](mouse_state) - Singleton-type class.  Tracks the state of the mouse.
 * [publisher_events](publisher_events) - Deprecated.
 * [singleton](singleton) - Metaclass for implementing singleton-type behaviors in classes.
