@@ -37,8 +37,9 @@ Contains a reference to the sending Message object.
 ### __init__()
   ```python
   __init__(self, sender, message_type, data)
-
+  ```
 Initializes the message data class with the provided parameters.
+
 ### MessageData()
   ```python
   class MessageData()
