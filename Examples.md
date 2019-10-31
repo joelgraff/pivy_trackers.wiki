@@ -13,8 +13,8 @@ Otherwise, the individual trackers themselves may be instanced directly from the
 
 The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging using a simple box consisting of four unconnected markers and lines are created.  
 
-<img src="images/select_drag_single.g if" alt="select drag">|
-<img src="images/select_drag_multiple.gif" alt="multiple select drag">
+<img src="images/select_drag_single.gif" alt="select drag">|
+<img src="images/select_drag_multiple .gif" alt="multiple select drag">
 :---:|:---:
 |Single Select and Drag | Multiple Select and Drag|
 
