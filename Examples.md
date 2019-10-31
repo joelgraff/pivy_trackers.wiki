@@ -7,11 +7,17 @@ Otherwise, the individual trackers themselves may be instanced directly from the
 **note:** It may be necessary to "fit the view" (click the magnifying glass icon) to bring the tracker into view after generation.
 
 # SelectDragTracker
-  ```pthon
+  ```python
   pivy_trackers.examples.select_drag
   ```
 
 The select_drag tracker demonstrates basic tracker highlighting, selection, and dragging using a simple box consisting of four unconnected markers and lines are created.  
+
+<img src="images/select_drag_single.gif" alt="select drag">|
+<img src="images/select_drag_multiple.gif" alt="multiple select drag">
+:---:|:---:
+|Single Select and Drag | Multiple Select and Drag|
+
 
 Import it using the FreeCAD Python console:
 
@@ -35,9 +41,13 @@ Import it using the FreeCAD Python console:
 
 # SelectDragLinkedTracker
 
-**EXPERIMENTAL**
-
 Similar to SelectDragTracker, SelectDragLinkedTracker demonstrates how to link trackers together such that changes in one will affect others.
+
+<img src="images/select_drag_linked_single.gif" alt="select drag linked single">|
+<img src="images/select_drag_linked_multiple.gif" alt="select drag linked multiple">
+:---:|:---:
+|Single Linked Select and Drag | Multiple Linked Select and Drag|
+
 
 Import it using the FreeCAD Python console:
 
