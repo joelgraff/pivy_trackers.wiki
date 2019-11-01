@@ -84,6 +84,22 @@ Difference between previous world position and current world position after the 
 3-tuple of the mouse cursor world position in document units
 
 ## Methods
+
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
+### set_mouse_position()
+  ```python
+  MouseSate().set_mouse_position(self, view_state, coord)
+  ```
+
+Update the component and object attribtues.  Used internally by MouseState().update()
+Force-set the position of the mouse cursor, provided a view and a coordinate location in world coordinates.
+Depends on PySide.QtGui.QCursor
+
 ### _udpate_button_state()
   ```python
   MouseState()._update_button_state(self, arg, view_state):
@@ -100,14 +116,6 @@ Updates mouse key press and position information.  Used internally by MouseState
   ```python
   MouseState()._update_component_state(self, info):
   ```
-Update the component and object attribtues.  Used internally by MouseState().update()
-
-### set_mouse_position()
-  ```python
-  MouseSate().set_mouse_position(self, view_state, coord)
-  ```
-Force-set the position of the mouse cursor, provided a view and a coordinate location in world coordinates.
-Depends on PySide.QtGui.QCursor
 
 ### update()
   ```python

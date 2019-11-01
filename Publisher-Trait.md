@@ -22,6 +22,12 @@ Class-level counter provided for unique ID naming
 Dictionary containing references to callbacks to which the object may dispatch event notifications.
 The dictionary consists of nested dictionaries of callbacks.  Each sub-dictionary is keyed to the event type as defined in PublisherEvents.  Each callback is keyed to it's own reference in the sub-dictionary.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### pub_id
   ```python
   pub_id = Publisher.counter

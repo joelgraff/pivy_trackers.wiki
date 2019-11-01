@@ -24,16 +24,22 @@ The following attributes are prototypes for [Base](Base-Trait) members:
   ```
 
 ## Static Attributes
+
+### _self_weak_list
   ```python
   Event._self_weak_list = []
   ```
 A list of weak references to event objects for pathing
+
+### _default_callback_node
   ```python
   Event._default_callback_node = None
   ```
 A callback node used for global event updates
 
 ## Static Methods
+
+### set_paths()
   ```python
   Event.set_paths()
   ```
@@ -121,11 +127,17 @@ Adds a `SoEventCallback` node to the group node referenced by `event`.  Use `add
   ```
 Convenience function to add a mouse (`SoLocation2Event`) event callback to the `events` group
 
-### events_enabled
+### events_enabled()
   ```python
   events_enabled(self)
   ```
 Returns whether or not event switch has enabled the event callback nodes
+
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
 
 ### remove_button_event()
   ```python

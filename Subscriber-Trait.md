@@ -35,6 +35,12 @@ Default subscriber id.
 
 ## Methods
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### notify()
   ```python
   notify(self, event_type, message, verbose)

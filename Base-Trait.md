@@ -67,9 +67,11 @@ Convenience attributes for access to the top / root nodes of the [CoinGroup](coi
     Base.__init__(self, name, parent=None)
 Class constructor.  Requires `name` as a string.  Names may have up to three parts, delimited by a period (.).  The last name is considered the name for the tracker object itself.  Optional `parent` is passed to the underlying [CoinGroup](coin_group) instance.
 
-### finalize()
-    self.finalize(self, node=None, parent=None)
-Finalize the object and corresponding graph structure, removing it from the scenegraph
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
 
 ### insert_into_scenegraph()
     self.insert_into_scenegraph(self, verbose=False)

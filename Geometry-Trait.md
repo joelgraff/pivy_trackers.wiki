@@ -38,11 +38,17 @@ Retains a copy of the previous set of coordinates applied to the geometry
 
 ## Methods
 
-### update()
+### finish()
   ```python
-  update(self, coordinates)
+  finish(self)
   ```
-Base implementation for geometry updates.  Currently does nothing.
+Destruction and cleanup.
+
+### get_coordinates()
+  ```python
+  get_coordinates(self, _dtype=tuple)
+  ```
+Returns a list of the coordinate value(s) stored in `coordinate` (specifically, `SoCoordinate3.point.getValues()`) as a list of iterable objects.  The type of iterable may be specified with `_dtype`.
 
 ### set_coordinates()
   ```python
@@ -52,11 +58,11 @@ Set the passed coordinates as the value(s) of the `coordinate` node.
 
 `coordinate` may be either a single or list of, `Iterable` data structure(s).  Structures are converted to Python tuples if not already in that form.
 
-### get_coordinates()
+### update()
   ```python
-  get_coordinates(self, _dtype=tuple)
+  update(self, coordinates)
   ```
-Returns a list of the coordinate value(s) stored in `coordinate` (specifically, `SoCoordinate3.point.getValues()`) as a list of iterable objects.  The type of iterable may be specified with `_dtype`.
+Base implementation for geometry updates.  Currently does nothing.
 
 # Example
   ```python

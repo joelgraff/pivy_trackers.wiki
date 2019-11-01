@@ -80,6 +80,12 @@ Performs multi-selection.  Called internally from Select event callbacks.
   ```
 Performs single-selection.  Called internally from Select event callbacks.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### is_selected()
   ```python
   is_selected(self)

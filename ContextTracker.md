@@ -22,6 +22,12 @@ The ContextTracker should never not sink / consume events
     __init__(self, name, view, parent=None)
 Initializes Base, Event, and Select traits and the corresponding Singleton state classes.  Also adds mouse movement and button event callbacks to provide the negative selection context.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 # Example
 
 Refer to the [MarkerTracker Example](MarkerTracker#Example) or [LineTracker Example](LineTracker#Example) for details

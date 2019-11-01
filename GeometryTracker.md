@@ -26,6 +26,12 @@ Indicates the drag style (the method by which the drag center point is determine
 Add `SoEventCallback` nodes and Select trait callback references to the graph.
 Must be called by the inheriting class to enable node events.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 Parameters:
 * node - a reference to the geometry node.  Required if applying event pathing.
 * add_callback - add a `SoEventCallback` node to the graph.  Useful only if a path is applied.

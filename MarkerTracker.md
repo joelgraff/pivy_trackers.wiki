@@ -33,6 +33,12 @@ Point (or list of points) in tuple form applied to the `geometry.coordinate` nod
 Initialize the MarkerTracker class, defining the marker point(s), it's name, and parent node.
 Also ensures marker node is visible, and style is set.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### notify_geometry()
   ```python
   notify_geometry(self, message)

@@ -47,6 +47,12 @@ A reference to the Style graph structure defined as a CoinGroup.  This structure
   ```
 Construct and initialize the class, setting default style values and creating the Style graph structure.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### set_style()
   ```python
     set_style(self, style=None, draw=None, color=None)

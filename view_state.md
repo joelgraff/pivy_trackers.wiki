@@ -6,6 +6,14 @@ The `ViewState` class provides a number of view-related services, including trig
 
 # API
 
+## Class Statics
+
+### global_view_mouse_event()
+  ```python
+  global_view_mouse_event(arg)
+  ```
+`SoLocation2` mouse event callback method.  Applied at a scope global to all instanced trackers to provide reliable view state updates.
+
 ## Attributes
 
 ### _matrix
@@ -63,6 +71,12 @@ Add a callback to the specified event class
   ViewState().add_mouse_event(self, callback)
   ```
 Convenience function to add a mouse movement callback
+
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
 
 ### get_active_task_panel()
   ```python

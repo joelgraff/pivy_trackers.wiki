@@ -44,6 +44,12 @@ Convenience function to dispatch `MessageTypes.INTERNAL._USER_INTERFACE` message
 * `data` - The data to pass in the message.  For example, a tuple or list of tuples of world coordinates.
 * `verbose` - Flag dictating console output upon message dispatch.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### notify()
   ```python
   notify(self, message)

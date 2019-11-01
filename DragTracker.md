@@ -118,6 +118,12 @@ DragTracker `SoMouseButton` event callback
   ```
 DragTracker `SoLocation2` event callback
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### insert_full_drag()
   ```python
   insert_full_drag(self, node)

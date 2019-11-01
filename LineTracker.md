@@ -44,6 +44,12 @@ A list of points (3-tuples) for the line definition.
   ```
 Initializes the [`LineTracker`](LineTracker), applying the list of points (in tuple form) to the underlying `SoCoordinate3` node.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### link_marker()
   ```python
   link_marker(self, marker, index)

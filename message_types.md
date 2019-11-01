@@ -57,6 +57,12 @@ NAMES is a Python `dict` object providing string names of user-defined message t
   ``` 
 Creates a new custom message type named according to `message_type_name` (string).  Modifies `MessageTypes.CUSTOM` and `MessageTypes.NAMES`.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 # Example
 
 Refer to the [Message](Message-Trait) documentation for an example.

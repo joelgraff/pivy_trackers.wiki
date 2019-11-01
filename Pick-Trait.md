@@ -34,6 +34,12 @@ Reference to the `SoPickStyle` node added directly to `base.top`.
   ```
 Construct the class, creating the `SoPickStyle` node and adding it to the base graph.
 
+### finish()
+  ```python
+  finish(self)
+  ```
+Destruction and cleanup.
+
 ### set_pick_style()
   ```python
   set_pick_style(self, is_pickable)
