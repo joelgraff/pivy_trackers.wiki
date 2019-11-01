@@ -9,14 +9,14 @@ ButtonState is a support class for MouseState, tracking the state of mouse butto
 ### pressed
 
 ```python
-button.pressed = False
+pressed = False
 ```
 Sets / returns state of button press
 
 ***
 ### screen_position
 ```python
-button.screen_position = ()
+screen_position = ()
 ```
 2-Tuple describing the screen position in pixels of the last button press
 
@@ -24,7 +24,7 @@ button.screen_position = ()
 
 ### world_position
 ```python
-button.world_position = ()
+world_position = ()
 ```
 3-Tuple describing the position in document units of the last button press
 
@@ -32,14 +32,14 @@ button.world_position = ()
 
 ### dragging
 ```python
-button.dragging = False
+dragging = False
 ```
 Flag indicating whether the button has been depressed as a part of a dragging operation
 
 ***
 ### drag_start
 ```python
-button.drag_start = ()
+drag_start = ()
 ```
 Tuple indicating the start of the drag operation in world coordinates.
 
@@ -52,12 +52,20 @@ __init__(self)
 ```
 Provides attribute initial values
 ***
+
 ### reset()
 ```python
-button.reset()
+reset(self)
 ```
 Resets the button values by calling __init__()
 ***
+
+### finish()
+```python
+finish(self)
+```
+Destruction and cleanup.
+
 # Example
 ```python
   from pivy_trackers.support.button_state import ButtonState
