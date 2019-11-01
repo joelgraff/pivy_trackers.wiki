@@ -1,6 +1,6 @@
 # Overview
 
-The Base trait provides common core features for other traits.  These features include [Publisher](Publisher-Trait) / [Subscriber](Subscriber-Trait) traits, initialization of the [ViewState](view_state) and [MouseState](mouse_state) singletons, and scenegraph node management convenience wrappers
+The Base trait provides common core features for other traits.  These features include [Publish](Publish-Trait) / [Subscribe](Subscribe-Trait) traits, initialization of the [ViewState](view_state) and [MouseState](mouse_state) singletons, and scenegraph node management convenience wrappers
 
 Refer to the diagram for the [Base scenegraph structure](scenegraph#base-structure) for more information.
 
@@ -8,7 +8,7 @@ Refer to the diagram for the [Base scenegraph structure](scenegraph#base-structu
 
 ## Dependencies
 
-The Base Trait inherits the [Publisher](Publisher-Trait) and [Subscriber](Subscriber-Trait) traits.
+The Base Trait inherits the [Publish](Publish-Trait) and [Subscribe](Subscribe-Trait) traits.
 
 ## Prototypes
 

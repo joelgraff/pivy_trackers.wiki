@@ -24,10 +24,10 @@
 * [geometry](Geometry-Trait)
 * [message](Message-Trait)
 * [pick](Pick-Trait)
-* [publisher](Publisher-Trait)
+* [publish](Publish-Trait)
 * [select](Select-Trait)
 * [style](Style-Trait)
-* [subscriber](Subscriber-Trait)
+* [subscribe](Subscribe-Trait)
 
 ### [Coin](coin-modules)
 * [coin_enums](coin_enums)

@@ -1,11 +1,11 @@
 # Overview
 
-The Subscriber trait is used in conjunction with the [Publisher](Publisher-Trait) to provide inter-object messaging for Python objects.
+The Subscribe trait is used in conjunction with the [Publish](Publish-Trait) to provide inter-object messaging for Python objects.
 
 # API
 
 ## Dependencies
-The publisher / subscriber pattern implemented here is generic.  Though it used with the [Message](Message-Trait), [MessageTypes](message_types) and [MessageData](message_data) classes, it does not depend on them.
+The publish / subscribe pattern implemented here is generic.  Though it used with the [Message](Message-Trait), [MessageTypes](message_types) and [MessageData](message_data) classes, it does not depend on them.
 
 Loose dependency on the [Base](Base-Trait) trait class.
 
@@ -13,7 +13,7 @@ Loose dependency on the [Base](Base-Trait) trait class.
 
 ### name
   ```python
-  name = 'Subscriber'
+  name = 'Subscribe'
   ```
 Overridden by objects inheriting the [Base](Base-Trait) trait.
 
@@ -29,9 +29,9 @@ Class-level object creation counter.
 
 ### sub_id
   ```python
-  sub_id = Subscriber.counter
+  sub_id = Subscribe.counter
   ```
-Default subscriber id.
+Default subscribe id.
 
 ## Methods
 
@@ -53,4 +53,4 @@ Base implementation for output to console only.  Must be overrode in inheriting 
 
 # Example
 
-Refer to the [Publisher](Publisher-Trait) documentation.
+Refer to the [Publish](Publish-Trait) documentation.

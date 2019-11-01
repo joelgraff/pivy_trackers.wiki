@@ -1,11 +1,11 @@
 # Overview
 
-The Publisher class is used in tandem with the [Subscriber class](subscriber_events) to provide object-level event notification and handling.  This level of communication happens strictly within Python apart from Coin3D.
+The Publish class is used in tandem with the [Subscribe class](subscribe_events) to provide object-level event notification and handling.  This level of communication happens strictly within Python apart from Coin3D.
 
 # API
 
 ## Dependencies
-The publisher / subscriber pattern implemented here is generic.  Though it used with the [Message](Message-Trait), [MessageTypes](message_types) and [MessageData](message_data) classes, it does not depend on them.
+The publish / subscribe pattern implemented here is generic.  Though it used with the [Message](Message-Trait), [MessageTypes](message_types) and [MessageData](message_data) classes, it does not depend on them.
 
 ## Attributes
 
@@ -20,7 +20,7 @@ Class-level counter provided for unique ID naming
   event_callbacks = {}
   ```
 Dictionary containing references to callbacks to which the object may dispatch event notifications.
-The dictionary consists of nested dictionaries of callbacks.  Each sub-dictionary is keyed to the event type as defined in PublisherEvents.  Each callback is keyed to it's own reference in the sub-dictionary.
+The dictionary consists of nested dictionaries of callbacks.  Each sub-dictionary is keyed to the event type as defined in PublishEvents.  Each callback is keyed to it's own reference in the sub-dictionary.
 
 ### finish()
   ```python
@@ -30,9 +30,9 @@ Destruction and cleanup.
 
 ### pub_id
   ```python
-  pub_id = Publisher.counter
+  pub_id = Publish.counter
   ```
-Default id value for each Publisher instance
+Default id value for each Publish instance
 
 ## Methods
 
@@ -40,11 +40,11 @@ Default id value for each Publisher instance
   ```python
   __init__(self):
   ```
-Initializes the publisher class attributes, incrementing the class counter.
+Initializes the publish class attributes, incrementing the class counter.
 
-### get_subscribers()
+### get_subscribes()
   ```python
-  get_subscribers(self, events = None)
+  get_subscribes(self, events = None)
   ```
 Returns a list all callbacks registered for the specified events, passed as a single value or a list.  Multiple events must be specified separately as a list.
 
@@ -54,7 +54,7 @@ Returns a list all callbacks registered for the specified events, passed as a si
   ```
 Registers an object for notification of specified events via a referenced callback method
 
-* `who` - an object which inherits [Subscriber](Subscriber-Trait)
+* `who` - an object which inherits [Subscribe](Subscribe-Trait)
 * `events` - a single event or list of events
 * `callback` - a reference to a callback method.  If None, `notify()` is assumed.
 
@@ -64,7 +64,7 @@ Registers an object for notification of specified events via a referenced callba
   ```
 Unregisters an object from a specified event or events.
 
-* `who` a reference to a previously-registered [Subscriber](Subscriber-Trait) object.
+* `who` a reference to a previously-registered [Subscribe](Subscribe-Trait) object.
 * `events` a single event or list of events from which the object shall be unregistered.
 
 ### dispatch()
@@ -82,8 +82,8 @@ Dispatches a message to one or several events.
   ```python
   import types
 
-  from pivy_trackers.trait.publisher import Publisher
-  from pivy_trackers.trait.subscriber import Subscriber
+  from pivy_trackers.trait.publish import Publish
+  from pivy_trackers.trait.subscribe import Subscribe
 
   MESSAGES = [1, 2, 4, 8]
 
@@ -100,7 +100,7 @@ Dispatches a message to one or several events.
 
       return _result
 
-  class MyPublisher(Publisher):
+  class MyPublish(Publish):
 
       def __init__(self):
           """
@@ -109,7 +109,7 @@ Dispatches a message to one or several events.
 
           super().__init__()
 
-  class MySubscriber(Subscriber):
+  class MySubscribe(Subscribe):
 
       def __init__(self):
           """
@@ -125,11 +125,11 @@ Dispatches a message to one or several events.
 
           super().notify(event_type, message, verbose)
 
-  my_pub = MyPublisher()
+  my_pub = MyPublish()
   my_subs = []
 
   for _i in range(0, 7):
-      my_subs.append(MySubscriber())
+      my_subs.append(MySubscribe())
 
   for _i in range(0, 4):
       my_pub.register(my_subs[_i], MESSAGES[_i])

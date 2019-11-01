@@ -8,7 +8,7 @@ Both internal (predefined) and custom (user-defined) messaging is supported.
 
 ## Dependencies
 
-The Message trait depends on the [MessageTypes](message_types) and MessageData(message_data) support classes, as well as the [Publisher](Publisher-Trait) and [Subscriber](Subscriber-Trait) trait classes.
+The Message trait depends on the [MessageTypes](message_types) and MessageData(message_data) support classes, as well as the [Publish](Publish-Trait) and [Subscribe](Subscribe-Trait) trait classes.
 
 ## Attributes
 
@@ -75,7 +75,7 @@ Overrideable notification callback for received `MessageTypes.INTERNAL._USER_INT
 Convenience function for registering objects for notifications of `MessageTypes.INTERNAL._GEOMETRY` messages.
 
 * `who` - An object inheriting [Message](Message-Trait).
-* `duplex` - flag indicating reciprocal registration of `self` as a subscriber to `who`.
+* `duplex` - flag indicating reciprocal registration of `self` as a subscribe to `who`.
 
 ### register_user_interface()
   ```python
@@ -84,7 +84,7 @@ Convenience function for registering objects for notifications of `MessageTypes.
 Convenience function for registering objects for notifications of `MessageTypes.INTERNAL._USER_INTERFACE` messages.
 
 * `who` - An object inheriting [Message](Message-Trait).
-* `duplex` - flag indicating reciprocal registration of `self` as a subscriber to `who`.
+* `duplex` - flag indicating reciprocal registration of `self` as a subscribe to `who`.
 
 ### unregister_geometry()
   ```python

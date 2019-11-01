@@ -51,7 +51,7 @@ Updates the `SoCoordinate3` node using the passed coordinates.  Early terminatio
 
 Parameters:
 * `coordinates` - A list of world coordinates in tuple form.
-* `notify` - Should update be dispatched as a message to registered subscribers?  Default True.
+* `notify` - Should update be dispatched as a message to registered subscribes?  Default True.
 
 # Example
 
