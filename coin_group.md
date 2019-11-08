@@ -66,36 +66,56 @@ Returns a reference to the new node.
 * `name` - the node name.  If empty, the coin3D class name is used
 
 ### copy()
-    copy(self)
+  ```python
+  copy(self)
+  ```
 Returns a copy of the CoinGroup graph's `root` node
 
 ### dump()
-    dump(self)
+  ```python
+  dump(self)
+  ```
 Dumps the structure of the CoinGroup to the console, starting at the `root` node
 
 ### finalize()
-    finalize(self, parent=None):
+  ```python
+  finalize(self, parent=None):
+  ```
 Destroy the CoinGroup node graph.
 
 * `parent` - the parent node.  Defaults to `self.parent`
 
 ### get_center()
-    get_center(self)
+  ```python
+  get_center(self)
+  ```
 Returns the center of rotation for the group transform as a tuple
 
+### get_rotation()
+  ```python
+  get_rotation(self)
+  ```
+Returns the angle of rotation of the transform in radians
+
 ### get_translation()
-    get_translation(self)
+  ```python
+  get_translation(self)
+  ```
 Returns the translation for the group transform as a tuple
 
 ### insert_node()
-    insert_node(self, node, parent=None)
+  ```python
+  insert_node(self, node, parent=None)
+  ```
 Inserts a node into the graph.
 
 * `node` - the node to insert, either a Coin3D `SoNode` or a `CoinGroup`
 * `parent` - the node to act as parent.  Defaults to `self.top` if None
 
 ### is_visible()
-    is_visible(self)
+  ```python
+  is_visible(self)
+  ```
 Returns a boolean indicating whether or not the graph is visible
 
 ### remove_node()
@@ -120,7 +140,7 @@ Set the center point of the group `SoTransform` node.
   ```
 Set the rotation angle of the group `SoTransform` node.  
 
-* `Center` - Axis of rotation as a tuple.<br>
+* `Center` - Point of rotation as a tuple, uses existing if None.<br>
 * `Angle` - Angle of rotation in radians.
 
 ### set_translation()
