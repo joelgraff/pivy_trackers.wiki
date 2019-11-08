@@ -55,13 +55,15 @@ References a coin `SoTransform` node, if defined.
 ## Methods
 
 ### add_node()
-    add_node(self, node_class, name='')
-
+  ```python
+  add_node(self, node_class, name='')
+  ```
 Adds a node of the specified node class to the current CoinGroup graph using the provided name.
-If name is unspecified, the coin class name is used.
 Name is appended to the end of the current group name, separated by a double underscore ('__')
 
 Returns a reference to the new node.
+* `node_class` - The class of node to add
+* `name` - the node name.  If empty, the coin3D class name is used
 
 ### copy()
     copy(self)
@@ -73,9 +75,9 @@ Dumps the structure of the CoinGroup to the console, starting at the `root` node
 
 ### finalize()
     finalize(self, parent=None):
+Destroy the CoinGroup node graph.
 
-Destroy the CoinGroup node graph.  If `parent` is undefined, `self.parent` is assumed.
-Invalid parent results in no action.
+* `parent` - the parent node.  Defaults to `self.parent`
 
 ### get_center()
     get_center(self)
@@ -87,35 +89,51 @@ Returns the translation for the group transform as a tuple
 
 ### insert_node()
     insert_node(self, node, parent=None)
+Inserts a node into the graph.
 
-Inserts a node into the graph.  If parent is undefined, defaults to `top` node reference.
+* `node` - the node to insert, either a Coin3D `SoNode` or a `CoinGroup`
+* `parent` - the node to act as parent.  Defaults to `self.top` if None
 
 ### is_visible()
     is_visible(self)
 Returns a boolean indicating whether or not the graph is visible
 
 ### remove_node()
-    remove_node(self, node)
+  ```python
+  remove_node(self, node)
+  ```
 Remove a node from the graph
 
+* `node` - the node to remove
+
 ### set_center()
-    set_center(self, point)
+  ```python
+  set_center(self, point)
+  ```
 Set the center point of the group `SoTransform` node.  
-`point` - Center point coordinate in tuple form.
+
+* `point` - Center point coordinate in tuple form.
 
 ### set_rotation()
-    set_rotation(self, center, angle)
+  ```python
+  set_rotation(self, angle, center=None)
+  ```
 Set the rotation angle of the group `SoTransform` node.  
-`Center` - Axis of rotation as a tuple.<br>
-`Angle` - Angle of rotation in radians.
+
+* `Center` - Axis of rotation as a tuple.<br>
+* `Angle` - Angle of rotation in radians.
 
 ### set_translation()
-    set_translation(self, point)
+  ```python
+  set_translation(self, point)
+  ```
 Set the translation of the group `SoTransform` node.
-`point` - Total translation expressed as a tuple.
+* `point` - Total translation expressed as a tuple.
 
 ### set_visibility()
-    set_visibility(self, visible=True)
+  ```python
+  set_visibility(self, visible=True)
+  ```
 Toggles the graph's visibility setting `self.switch.whichChild` to either 0 or -1.
 
 # Example
