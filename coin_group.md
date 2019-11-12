@@ -95,7 +95,7 @@ Returns the center of rotation for the group transform as a tuple
   ```python
   get_rotation(self)
   ```
-Returns the axis and angle of rotation of the transform as [tuple(), float (radians)]
+Returns the axis and angle (radians) of rotation of the transform as `[tuple(), float]`
 
 ### get_translation()
   ```python
