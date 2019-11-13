@@ -105,11 +105,12 @@ Returns the translation for the group transform as a tuple
 
 ### insert_node()
   ```python
-  insert_node(self, node, parent=None)
+  insert_node(self, node, index=-1, parent=None)
   ```
 Inserts a node into the graph.
 
 * `node` - the node to insert, either a Coin3D `SoNode` or a `CoinGroup`
+* `index` - the index position in which to insert the node.  -1 specifies the end of the list.
 * `parent` - the node to act as parent.  Defaults to `self.top` if None
 
 ### is_visible()
