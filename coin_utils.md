@@ -34,12 +34,12 @@ Inserts `node` into `parent`.  If `index` is non-negative, `node` will be insert
 
 ### get_rotation()
   ```python
-  get_rotation(angle, center)
+  get_rotation(angle, axis=(0.0, 0.0, 1.0))
   ```
 Return a coin3D `SbRotation` object using the provided point of rotation and angle
 
 * `angle` - The angle of rotation in radians.
-* `center` - The center point, or point of rotation in tuple form.
+* `axis` - The axis of rotation in tuple form.  Defaults to unit-z axis.
 
 ### remove_child()
   ```python
