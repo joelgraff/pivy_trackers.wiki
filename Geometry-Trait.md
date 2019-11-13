@@ -52,11 +52,17 @@ Returns a list of the coordinate value(s) stored in `coordinate` (specifically, 
 
 ### set_coordinates()
   ```python
-    set_coordinates(self, coordinates=None)
+  set_coordinates(self, coordinates=None)
   ```
 Set the passed coordinates as the value(s) of the `coordinate` node.
 
 `coordinate` may be either a single or list of, `Iterable` data structure(s).  Structures are converted to Python tuples if not already in that form.
+
+### transform_points()
+  ```python
+  transform_points(self)
+  ```
+Convenience function that calls [ViewState.transform_points](view_state#transform_points) to transform the coordinates in the local `SoCoordinate3` node
 
 ### update()
   ```python
