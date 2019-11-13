@@ -105,7 +105,7 @@ Returns the translation for the group transform as a tuple
 
 ### insert_node()
   ```python
-  insert_node(self, node, index=-1, parent=None)
+  insert_node(self, node, parent=None, index=-1)
   ```
 Inserts a node into the graph.
 
