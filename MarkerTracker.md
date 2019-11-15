@@ -45,6 +45,12 @@ Destruction and cleanup.
   ```
 Message notification callback for `MessageTypes.INTERNAL._GEOMETRY` messages.  If more than one coordinate is passed, only the first is used.  Coordinates must be world coordinates passed as a list of tuples.  Also handles updates from [LineTracker](LineTracker) objects to which the MarkerTracker is linked.
 
+### notify_widget()
+  ```python
+  notify_widget(self, message)
+  ```
+Notification callback for messages of the type `MessageTypes.INTERNAL._WIDGET`.
+
 ### set_style()
   ```python
   set_style(self, style=None, draw=None, color=None)
