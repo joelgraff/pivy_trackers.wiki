@@ -62,6 +62,12 @@ Links a [MarkerTracker](MarkerTracker) to a line coordinate, updating that coord
   ```
 Notification callback for messages of the type `MessageTypes.INTERNAL._GEOMETRY`.  Incoming geometry updates must have the same number of coordinates as are currently defined in the LineTracker's `SoCoordinate3` node.  Updates from linked markers are also managed in this method.
 
+### notify_widget()
+  ```python
+  notify_widget(self, message)
+  ```
+Notification callback for messages of the type `MessageTypes.INTERNAL._WIDGET`.
+
 ### update()
   ```python
   update(self, points)
