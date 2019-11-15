@@ -35,11 +35,11 @@ Convenience function to dispatch `MessageTypes.INTERNAL._GEOMETRY` messages.
 * `data` - The data to pass in the message.  For example, a tuple or list of tuples of world coordinates.
 * `verbose` - Flag dictating console output upon message dispatch.
 
-### dispatch_user_interface()
+### dispatch_widget()
   ```python
   dispatch_user_interface(self, data, verbose=False)
   ```
-Convenience function to dispatch `MessageTypes.INTERNAL._USER_INTERFACE` messages.
+Convenience function to dispatch `MessageTypes.INTERNAL._WIDGET` messages.
 
 * `data` - The data to pass in the message.  For example, a tuple or list of tuples of world coordinates.
 * `verbose` - Flag dictating console output upon message dispatch.
