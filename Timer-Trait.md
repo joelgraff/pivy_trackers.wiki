@@ -24,7 +24,18 @@ A dictionary of timers which have been created, keyed to their user-defined id.
   ```python
     __init__(self)
   ```
-Construct and initialize the class, setting default style values and creating the Style graph structure.
+Construct and initialize the class.
+
+### add_timer()
+  ```python
+  add_timer(self, interval, data, callback=None, timer_id=None, start=True)
+  ```
+Adds a new timer to the tracker inheriting this trait.
+
+Parameters:
+* `interval` - A float indicating the number of seconds at which the timer will recur
+* `data` - User data that will be passed back to the callback function
+* `callback=None` - User-defined callback function.  If not supplied, the class static function is used, which may be overridden in the inheriting class
 
 ### finish()
   ```python
@@ -32,60 +43,65 @@ Construct and initialize the class, setting default style values and creating th
   ```
 Destruction and cleanup.
 
-### set_style()
+### remove_timer()
   ```python
-    set_style(self, style=None, draw=None, color=None)
+  remove_timer(self, timer_id)
   ```
-Apply `style` to the `draw` and `color` nodes.  If `style` is `None`, the style defined in `coin_style` is used.  If `active_style` is also the passed style, nothing is done.  If `draw` or `color` are defined, `style` is applied to those nodes.  Otherwise, the style is applied to the `style.draw` and `style.color` nodes.
+Remove an existing timer, deleting it from the `timers` dictionary.
+
+* `timer_id` - The id of the timer.  If omitted, it is indexed with it's order in the dictionary.
+
+### start_timer()
+  ```python
+  start_timer(self, timer_id)
+  ```
+Start / schedule a timer
+
+* `timer_id` - The id of the timer as a string.
+
+### stop_timer()
+  ```python
+  stop_timer(self, timer_id)
+  ```
+Stop / unschedule a timer
+
+### timer_callback()
+  ```python
+  timer_callback(self, data, sensor)
+  ```
+Callback for the timer object.  May be overridden in the inheriting class.  Alternative methods may be used which include the `data` and `sensor` parameters
+
+* `data` - The user-defined data.  This is always a reference to the Timer trait instance itself.  Access user defined data by calling `data.data`
+* `sensor` - A reference to the Coin3D `SoTimerSensor` object instance.
+
+* `timer_id` - The id of the timer as a string
 
 # Example
   ```python
+  import FreeCADGui as Gui
 
-  from pivy_trackers.coin.coin_enums import NodeTypes as Nodes
-  from pivy_trackers.coin.coin_styles import CoinStyles as Styles
+  from pivy import coin
 
   from pivy_trackers.trait.base import Base
-  from pivy_trackers.trait.event import Event
-  from pivy_trackers.trait.style import Style
-  from pivy_trackers.trait.geometry import Geometry
+  from pivy_trackers.trait.timer import Timer
 
-  class my_tracker(Base, Event, Style, Geometry):
+  class MyTimerTracker(Base, Timer):
 
-  def __init__(self):
+      def __init__(self):
 
-      super().__init__(name='my_tracker', parent=None)
+          super().__init__('MyTimerTracker', Gui.ActiveDocument.ActiveView)
 
-      #Add a mouse movement and button event callback,
-      #creating a new `SoEventCallback` node automatically
-      self.add_mouse_event(self.my_mouse_event)
-      self.add_button_event(self.my_button_event)
+          self.insert_into_scenegraph(True)
 
-      #Create some geometry
-      self.geometry.add_node(Nodes.LINE_SET, 'my_marker')
+      def on_insert(self):
+          """
+          Base callback method override, called after insert into scenegraph
+          """
 
-      #Add a reference to the geometry for creating a path
-     self.path_nodes.append(_marker)
+          self.add_timer(1.0, 'my timer data')
 
-      #Place the geometry at the origin
-      self.geometry.set_coordinates([(0.0, 0.0, 0.0), (100.0, 100.0, 0.0)])
+      def timer_callback(self, data, sensor):
 
-  def my_mouse_event(self, user_data, event_cb):
+          print('MyTimerTracker.timer_callback sensor data:', data.data)
 
-     #abort if the object is currently selected
-     if self.active_style == Styles.DASHED:
-         return
-
-     #highlight if mouse moves over object, revert to default if not
-     if self.mouse_state.component == self.name:
-         self.set_style(Styles.SELECTED)
-     else:
-         self.set_style()
-
-  def my_button_event(self, user_data, event_cb):
-      
-      #toggle selection styles
-      if self.active_style == Styles.DASHED:
-          self.set_style()
-      else:
-          self.set_style(Styles.DASHED)
-  ```
+    ```
