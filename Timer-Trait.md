@@ -1,43 +1,22 @@
 # Overview
 
-The Style trait provides visual styling for coin3D geometry by adding `SoDrawStyle` and `SoBaseColor` nodes to the graph.
+The Timer trait provides recurring timers which may be hooked to a Python callback method for timed events or animation.
 
-Pre-defined styles are created and managed using the [`CoinStyles`](coin_styles) class.
-
-Refer to the diagram for the [Style scenegraph structure](scenegraph#style-structure) for more information.
+Unlike most other traits, the Timer trait does not have a graph structure
 
 # API
 
 ## Dependencies
 
-The Style trait depends on the [Base](Base-Trait) trait.
-
-## Prototypes
-
-    #Defined in Base
-    base
-    name
+None
 
 ## Attributes
 
-### coin_style
+### timers
   ```python
-  coin_style = CoinStyles.BASE
+  timers = {}
   ```
-The default style of the node
-
-### active_style
-  ```python
-  active_style = CoinStyles.BASE
-  ```
-The style currently applied to the node
-
-### style
-  ```python
-   style = CoinGroup(is_separator=False, is_switched=False,
-            parent=self.base, name=self.name +'__STYLE')
-  ```
-A reference to the Style graph structure defined as a CoinGroup.  This structure consists of a single `SoGroup` node with `SoDrawStyle` and `SoBaseColor` nodes as immediate children.
+A dictionary of timers which have been created, keyed to their user-defined id.
 
 ## Methods
 
