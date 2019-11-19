@@ -35,4 +35,7 @@ Initializes the instance with the following parameters:
 * `schedule` - boolean indicating whether or not the timer should be scheduled in the scenegraph when constructed
 * `callback=None` - timer callback.  If None, a default lambda function is supplied
 
+# Example
+
+Not to be used independently.  Refer to the [Timer trait class example](Timer-Trait#Example) for more information
   
