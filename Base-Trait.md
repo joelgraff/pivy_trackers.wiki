@@ -14,7 +14,7 @@ The Base Trait inherits the [Publish](Publish-Trait) and [Subscribe](Subscribe-T
 
 None
 
-## Statics
+## Static Attributes
 
 ### view_state
   ```python
@@ -27,6 +27,20 @@ Provides access to the ViewState singleton in the view_state module
   mouse_state = MouseState()
   ```
 Provides access to the MouseState singleton in the mouse_state module
+
+## Static Methods
+
+### init_graph()
+  ```python
+  init_graph(is_switched=True, is_separated=True, switch_first=True)
+  ```
+Sets flags which determine the initial structure of a [CoinGroup](coin_group) object.  Used by trackers to initialize the base coin group in custom configurations
+
+### on_insert()
+  ```python
+  on_insert()
+  ```
+Overrideable static callback which provides a guaranteed point at which the tracker graph has been added to the scenegraph.  Used by the [Timer trait](Timer-Trait) to schedule Coin3D sensors.  Triggered from [insert_into_scenegraph()](Base-Trait#insert_into_scenegraph).
 
 ## Attributes
 
