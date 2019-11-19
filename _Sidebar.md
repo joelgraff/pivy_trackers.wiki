@@ -28,6 +28,8 @@
 * [select](Select-Trait)
 * [style](Style-Trait)
 * [subscribe](Subscribe-Trait)
+* [timer](Timer-Trait)
+    * [TimerSensor](TimerSensor-Class)
 
 ### [Coin](coin-modules)
 * [coin_enums](coin_enums)
