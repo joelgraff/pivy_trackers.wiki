@@ -51,6 +51,14 @@ Remove an existing timer, deleting it from the `timers` dictionary.
 
 * `timer_id` - The id of the timer.  If omitted, it is indexed with it's order in the dictionary.
 
+### set_timer_interval()
+  ```python
+  set_timer_interval(self, timer_id, interval)
+  ```
+Set the interval at which a timer pops up.
+
+* `timer_id` - The id of the timer as a string
+* `interval` - The interval of recurrence in seconds.
 ### start_timer()
   ```python
   start_timer(self, timer_id)
