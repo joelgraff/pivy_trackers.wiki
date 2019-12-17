@@ -1,13 +1,5 @@
 # Getting Started
 
-### _Currently under construction._
-
-#### Please note the following:
-
-* Items with incomplete documentation are indicated in the sidebar with an excalamation point (!) preceding the page name.
-* Many code examples are only snippets and cannot be run directly
-* Lots of formatting inconsistencies and probably a few errors. ;)
-
 ## Installing
 
 Installation is straightforward.  
