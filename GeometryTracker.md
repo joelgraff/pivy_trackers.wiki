@@ -19,6 +19,12 @@ Indicates the drag style (the method by which the drag center point is determine
 
 ## Methods
 
+### __init__()
+  ```python
+  __init__(self, name, parent, view=None)
+  ```
+Constructor
+
 ### add_node_events()
   ```python
   add_node_events(self, node=None, add_callback=False, pathed=True)
