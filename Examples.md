@@ -52,8 +52,8 @@ Similar to SelectDragTracker, SelectDragLinkedTracker demonstrates how to link t
 Import it using the FreeCAD Python console:
 
   ```python
-  from pivy_trackers.examples.select_drag.select_drag_tracker import SelectDragTracker
-  tracker = SelectDragTracker(Gui.ActiveDocument.ActiveView)
+  from pivy_trackers.examples.select_drag.select_drag_linked_tracker import SelectDragLinkedTracker
+  tracker = SelectDragLinkedTracker(Gui.ActiveDocument.ActiveView)
   tracker.insert_into_scenegraph(True)
   ```
 # Other Examples
