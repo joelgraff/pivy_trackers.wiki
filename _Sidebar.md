@@ -3,7 +3,7 @@
 * [Examples](Examples)
     * [Overview](Examples#overview)
     * [SelectDragTracker](Examples#selectdragtracker)
-    * [SelectDrakLinkedTracker](Examples#selectdraglinkedtracker)
+    * [SelectDragLinkedTracker](Examples#selectdraglinkedtracker)
     * [Other](Examples#other-examples)
 * [Tutorials]
 * [Gallery]
