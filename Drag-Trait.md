@@ -3,8 +3,8 @@
 The Drag trait provides dragging operations for a tracker.  Features include:
 
 * Single / multiple object dragging
-* Microdragging (Shift key) - Drag at one-tenth the movement of the cursor
-* Rotation (Alt key) - Rotate about the tracker's center point
+* Microdragging (`Shift` key) - Drag at one-tenth the movement of the cursor
+* Rotation (`Alt` key) - Rotate about the tracker's center point
 
 # API
 
